@@ -1,0 +1,37 @@
+E-COMMERCE SALES & CUSTOMER CHURN ANALYSIS REPORT
+As of Date: 2025-12-31 (Churn window: >90 days inactive)
+==========================================================
+1. DATA CLEANING SUMMARY
+   Raw rows read              : 500
+   Duplicates removed         : 15
+   Negative qty corrected     : 8
+   Missing discounts -> 0%    : 6
+   Missing payments -> Unknown: 13
+   Clean rows exported        : 485
+
+2. SALES KPIs (DELIVERED ORDERS)
+   Delivered orders           : 294 / 485
+   Returned orders            : 94
+   Cancelled orders           : 97
+   Net Revenue (INR)          : 751,597.75
+   Total Profit (INR)         : 235,541.24
+   Profit Margin (%)          : 31.34%
+   Average Order Value (INR)  : 2,556.45
+
+3. CUSTOMER RETENTION & CHURN
+   Unique active buyers (2025): 132
+   Repeat buyers (2+ orders)  : 119 (90.2%)
+   Churned buyers (>90 days)  : 79 (59.8%)
+
+4. REVENUE & PROFIT BY CATEGORY (DELIVERED)
+   Electronics     : Revenue INR  244,366.95 | Profit INR  74,579.81
+   Home & Kitchen  : Revenue INR  179,679.95 | Profit INR  55,945.23
+   Personal Care   : Revenue INR  175,334.40 | Profit INR  55,733.90
+   Apparel         : Revenue INR  152,216.45 | Profit INR  49,282.30
+
+5. TOP CITIES BY DELIVERED REVENUE
+   Hyderabad       : INR  135,292.80
+   Bengaluru       : INR  133,531.05
+   Mumbai          : INR  132,339.25
+   Chennai         : INR  114,042.65
+   Pune            : INR  111,606.95
