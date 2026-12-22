@@ -1,0 +1,23 @@
+IT SERVICE DESK TICKET & SLA RESOLUTION REPORT (Q4 2025)
+==========================================================
+Total L1 Tickets          : 400
+SLA Met                   : 336 (84.0%)
+SLA Breached              : 64 (16.0%)
+Average Resolution (MTTR) : 6.94 hrs
+Escalated to Tier-2       : 51 (12.8%)
+Reopened Tickets          : 19 (4.8%)
+Average CSAT Score (1-5)  : 3.84
+
+BY PRIORITY
+  P1 - Critical  :  25 tickets | SLA Met  84.0% | Avg MTTR  1.32 hrs
+  P2 - High      :  87 tickets | SLA Met  85.1% | Avg MTTR  2.51 hrs
+  P3 - Medium    : 183 tickets | SLA Met  84.2% | Avg MTTR  5.05 hrs
+  P4 - Low       : 105 tickets | SLA Met  82.9% | Avg MTTR 15.27 hrs
+
+BY CATEGORY (Sorted by Volume)
+  Password / MFA Reset          : 112 tickets | SLA Met  79.5%
+  Outlook / MS Teams Issue      :  82 tickets | SLA Met  82.9%
+  Wi-Fi / VPN Connectivity      :  69 tickets | SLA Met  88.4%
+  Account Lockout / Permissions :  47 tickets | SLA Met  93.6%
+  Slow Laptop / Hardware        :  46 tickets | SLA Met  82.6%
+  Software Install / Access     :  44 tickets | SLA Met  81.8%
