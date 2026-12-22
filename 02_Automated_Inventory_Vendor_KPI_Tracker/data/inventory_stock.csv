@@ -1,0 +1,121 @@
+sku,item_name,category,warehouse,vendor_id,vendor_name,qty_on_hand,reorder_point,unit_cost_inr
+SKU-0001,Office Item 001,Office Supplies,Bengaluru-WH1,VND-01,Deccan Supply Co.,151,76,1776.23
+SKU-0002,IT Item 002,IT Accessories,Hyderabad-WH2,VND-02,Kaveri Components,28,31,1511.75
+SKU-0003,IT Item 003,IT Accessories,Hyderabad-WH1,VND-01,Deccan Supply Co.,192,79,567.44
+SKU-0004,Packaging Item 004,Packaging,Bengaluru-WH1,VND-04,Sahyadri Packaging,82,33,2804.32
+SKU-0005,IT Item 005,IT Accessories,Bengaluru-WH1,VND-06,Coastal Tech Trade,118,56,268.31
+SKU-0006,Packaging Item 006,Packaging,Bengaluru-WH1,VND-02,Kaveri Components,68,32,1056.53
+SKU-0007,IT Item 007,IT Accessories,Hyderabad-WH1,VND-04,Sahyadri Packaging,227,78,608.54
+SKU-0008,Networking Item 008,Networking,Hyderabad-WH1,VND-03,Bharat Electronics Hub,41,35,1664.43
+SKU-0009,Office Item 009,Office Supplies,Hyderabad-WH1,VND-05,Narmada Logistics,51,43,1128.37
+SKU-0010,Spare Item 010,Spare Parts,Hyderabad-WH2,VND-04,Sahyadri Packaging,0,32,2932.24
+SKU-0011,IT Item 011,IT Accessories,Bengaluru-WH1,VND-05,Narmada Logistics,44,31,1611.19
+SKU-0012,IT Item 012,IT Accessories,Hyderabad-WH1,VND-06,Coastal Tech Trade,3,40,2074.31
+SKU-0013,Networking Item 013,Networking,Hyderabad-WH2,VND-03,Bharat Electronics Hub,88,66,1400.43
+SKU-0014,Networking Item 014,Networking,Hyderabad-WH1,VND-04,Sahyadri Packaging,12,49,968.73
+SKU-0015,Spare Item 015,Spare Parts,Hyderabad-WH1,VND-04,Sahyadri Packaging,0,35,4150.08
+SKU-0016,Packaging Item 016,Packaging,Hyderabad-WH1,VND-03,Bharat Electronics Hub,176,75,604.6
+SKU-0017,IT Item 017,IT Accessories,Bengaluru-WH1,VND-02,Kaveri Components,66,29,266.26
+SKU-0018,Spare Item 018,Spare Parts,Bengaluru-WH1,VND-05,Narmada Logistics,0,74,411.37
+SKU-0019,Packaging Item 019,Packaging,Hyderabad-WH2,VND-04,Sahyadri Packaging,100,47,2933.28
+SKU-0020,IT Item 020,IT Accessories,Bengaluru-WH1,VND-06,Coastal Tech Trade,70,30,2852.72
+SKU-0021,IT Item 021,IT Accessories,Bengaluru-WH1,VND-04,Sahyadri Packaging,72,29,4309.67
+SKU-0022,Spare Item 022,Spare Parts,Hyderabad-WH2,VND-06,Coastal Tech Trade,0,25,3957.89
+SKU-0023,Office Item 023,Office Supplies,Bengaluru-WH1,VND-01,Deccan Supply Co.,131,46,2790.67
+SKU-0024,Spare Item 024,Spare Parts,Hyderabad-WH1,VND-04,Sahyadri Packaging,85,58,3695.77
+SKU-0025,Networking Item 025,Networking,Bengaluru-WH1,VND-06,Coastal Tech Trade,13,27,3213.16
+SKU-0026,IT Item 026,IT Accessories,Bengaluru-WH1,VND-02,Kaveri Components,123,77,381.23
+SKU-0027,IT Item 027,IT Accessories,Hyderabad-WH2,VND-01,Deccan Supply Co.,91,74,2699.8
+SKU-0028,Networking Item 028,Networking,Hyderabad-WH1,VND-05,Narmada Logistics,71,34,4027.43
+SKU-0029,Office Item 029,Office Supplies,Hyderabad-WH2,VND-01,Deccan Supply Co.,141,80,1868.9
+SKU-0030,Spare Item 030,Spare Parts,Hyderabad-WH2,VND-03,Bharat Electronics Hub,63,36,2735.41
+SKU-0031,Office Item 031,Office Supplies,Hyderabad-WH2,VND-02,Kaveri Components,72,66,2595.66
+SKU-0032,Networking Item 032,Networking,Hyderabad-WH2,VND-04,Sahyadri Packaging,209,74,1781.51
+SKU-0033,Packaging Item 033,Packaging,Hyderabad-WH2,VND-03,Bharat Electronics Hub,113,80,685.62
+SKU-0034,Packaging Item 034,Packaging,Hyderabad-WH1,VND-01,Deccan Supply Co.,109,42,3684.74
+SKU-0035,Spare Item 035,Spare Parts,Bengaluru-WH1,VND-03,Bharat Electronics Hub,104,76,1933.27
+SKU-0036,Office Item 036,Office Supplies,Hyderabad-WH1,VND-03,Bharat Electronics Hub,120,60,2805.56
+SKU-0037,Packaging Item 037,Packaging,Hyderabad-WH1,VND-05,Narmada Logistics,46,32,1930.56
+SKU-0038,Spare Item 038,Spare Parts,Bengaluru-WH1,VND-04,Sahyadri Packaging,116,80,3500.03
+SKU-0039,Packaging Item 039,Packaging,Hyderabad-WH2,VND-03,Bharat Electronics Hub,52,21,2926.42
+SKU-0040,Packaging Item 040,Packaging,Bengaluru-WH1,VND-05,Narmada Logistics,149,51,4011.29
+SKU-0041,Spare Item 041,Spare Parts,Hyderabad-WH1,VND-05,Narmada Logistics,136,73,2787.92
+SKU-0042,Spare Item 042,Spare Parts,Bengaluru-WH1,VND-06,Coastal Tech Trade,0,72,1669.33
+SKU-0043,Office Item 043,Office Supplies,Hyderabad-WH1,VND-02,Kaveri Components,126,64,1508.7
+SKU-0044,IT Item 044,IT Accessories,Hyderabad-WH1,VND-03,Bharat Electronics Hub,91,53,3229.91
+SKU-0045,Packaging Item 045,Packaging,Hyderabad-WH2,VND-04,Sahyadri Packaging,12,31,4063.22
+SKU-0046,Networking Item 046,Networking,Hyderabad-WH2,VND-04,Sahyadri Packaging,102,72,386.54
+SKU-0047,Networking Item 047,Networking,Hyderabad-WH2,VND-01,Deccan Supply Co.,9,21,1326.19
+SKU-0048,IT Item 048,IT Accessories,Bengaluru-WH1,VND-02,Kaveri Components,76,50,2688.42
+SKU-0049,Spare Item 049,Spare Parts,Hyderabad-WH2,VND-06,Coastal Tech Trade,153,67,1138.59
+SKU-0050,Spare Item 050,Spare Parts,Hyderabad-WH1,VND-03,Bharat Electronics Hub,95,49,1292.6
+SKU-0051,Office Item 051,Office Supplies,Hyderabad-WH1,VND-03,Bharat Electronics Hub,16,23,4196.57
+SKU-0052,Office Item 052,Office Supplies,Hyderabad-WH1,VND-04,Sahyadri Packaging,101,40,3877.5
+SKU-0053,Spare Item 053,Spare Parts,Hyderabad-WH1,VND-04,Sahyadri Packaging,96,61,729.14
+SKU-0054,Office Item 054,Office Supplies,Bengaluru-WH1,VND-06,Coastal Tech Trade,19,50,1659.22
+SKU-0055,Office Item 055,Office Supplies,Hyderabad-WH2,VND-02,Kaveri Components,134,53,885.79
+SKU-0056,IT Item 056,IT Accessories,Bengaluru-WH1,VND-04,Sahyadri Packaging,10,27,3826.4
+SKU-0057,Office Item 057,Office Supplies,Hyderabad-WH1,VND-03,Bharat Electronics Hub,0,36,343.76
+SKU-0058,Packaging Item 058,Packaging,Hyderabad-WH2,VND-03,Bharat Electronics Hub,64,23,2722.65
+SKU-0059,Spare Item 059,Spare Parts,Bengaluru-WH1,VND-03,Bharat Electronics Hub,0,79,3867.68
+SKU-0060,Packaging Item 060,Packaging,Hyderabad-WH1,VND-04,Sahyadri Packaging,70,24,3506.05
+SKU-0061,IT Item 061,IT Accessories,Hyderabad-WH1,VND-06,Coastal Tech Trade,150,55,3658.39
+SKU-0062,Office Item 062,Office Supplies,Bengaluru-WH1,VND-04,Sahyadri Packaging,140,51,2001.43
+SKU-0063,Office Item 063,Office Supplies,Hyderabad-WH2,VND-03,Bharat Electronics Hub,21,34,728.92
+SKU-0064,Packaging Item 064,Packaging,Hyderabad-WH2,VND-02,Kaveri Components,54,39,1732.61
+SKU-0065,Spare Item 065,Spare Parts,Bengaluru-WH1,VND-05,Narmada Logistics,152,53,2923.58
+SKU-0066,Spare Item 066,Spare Parts,Hyderabad-WH1,VND-02,Kaveri Components,60,45,1624.19
+SKU-0067,Spare Item 067,Spare Parts,Hyderabad-WH1,VND-06,Coastal Tech Trade,81,52,1283.01
+SKU-0068,Office Item 068,Office Supplies,Hyderabad-WH2,VND-04,Sahyadri Packaging,0,48,2598.5
+SKU-0069,Packaging Item 069,Packaging,Hyderabad-WH2,VND-04,Sahyadri Packaging,229,79,3342.93
+SKU-0070,Office Item 070,Office Supplies,Hyderabad-WH1,VND-01,Deccan Supply Co.,90,56,842.67
+SKU-0071,IT Item 071,IT Accessories,Hyderabad-WH2,VND-04,Sahyadri Packaging,167,78,4245.03
+SKU-0072,IT Item 072,IT Accessories,Bengaluru-WH1,VND-06,Coastal Tech Trade,3,20,2091.06
+SKU-0073,Spare Item 073,Spare Parts,Hyderabad-WH2,VND-02,Kaveri Components,45,66,216.74
+SKU-0074,Spare Item 074,Spare Parts,Bengaluru-WH1,VND-02,Kaveri Components,13,20,679.91
+SKU-0075,Networking Item 075,Networking,Hyderabad-WH1,VND-03,Bharat Electronics Hub,69,32,2214.79
+SKU-0076,IT Item 076,IT Accessories,Hyderabad-WH2,VND-02,Kaveri Components,91,63,2984.53
+SKU-0077,Packaging Item 077,Packaging,Hyderabad-WH1,VND-01,Deccan Supply Co.,108,40,3423.85
+SKU-0078,Packaging Item 078,Packaging,Bengaluru-WH1,VND-02,Kaveri Components,43,21,2005.96
+SKU-0079,Spare Item 079,Spare Parts,Bengaluru-WH1,VND-03,Bharat Electronics Hub,94,56,447.65
+SKU-0080,Packaging Item 080,Packaging,Hyderabad-WH2,VND-04,Sahyadri Packaging,165,60,1072.31
+SKU-0081,Spare Item 081,Spare Parts,Hyderabad-WH2,VND-05,Narmada Logistics,22,26,2053.54
+SKU-0082,Spare Item 082,Spare Parts,Hyderabad-WH1,VND-03,Bharat Electronics Hub,36,55,3136.72
+SKU-0083,Office Item 083,Office Supplies,Bengaluru-WH1,VND-05,Narmada Logistics,29,31,323.74
+SKU-0084,Networking Item 084,Networking,Bengaluru-WH1,VND-05,Narmada Logistics,112,45,473.0
+SKU-0085,Office Item 085,Office Supplies,Hyderabad-WH2,VND-05,Narmada Logistics,38,26,2459.93
+SKU-0086,Packaging Item 086,Packaging,Bengaluru-WH1,VND-03,Bharat Electronics Hub,83,73,2523.97
+SKU-0087,Office Item 087,Office Supplies,Bengaluru-WH1,VND-02,Kaveri Components,0,61,3593.16
+SKU-0088,IT Item 088,IT Accessories,Hyderabad-WH1,VND-06,Coastal Tech Trade,29,20,2576.33
+SKU-0089,Networking Item 089,Networking,Hyderabad-WH1,VND-03,Bharat Electronics Hub,90,30,1458.98
+SKU-0090,IT Item 090,IT Accessories,Hyderabad-WH1,VND-06,Coastal Tech Trade,79,68,3180.45
+SKU-0091,Office Item 091,Office Supplies,Bengaluru-WH1,VND-03,Bharat Electronics Hub,0,21,2523.9
+SKU-0092,Packaging Item 092,Packaging,Bengaluru-WH1,VND-03,Bharat Electronics Hub,23,50,906.3
+SKU-0093,Packaging Item 093,Packaging,Hyderabad-WH1,VND-04,Sahyadri Packaging,0,70,1684.86
+SKU-0094,Packaging Item 094,Packaging,Hyderabad-WH1,VND-05,Narmada Logistics,124,77,3582.26
+SKU-0095,Spare Item 095,Spare Parts,Hyderabad-WH1,VND-04,Sahyadri Packaging,0,58,2386.99
+SKU-0096,Office Item 096,Office Supplies,Bengaluru-WH1,VND-03,Bharat Electronics Hub,41,33,1617.46
+SKU-0097,Spare Item 097,Spare Parts,Hyderabad-WH1,VND-03,Bharat Electronics Hub,165,55,1254.4
+SKU-0098,IT Item 098,IT Accessories,Hyderabad-WH2,VND-06,Coastal Tech Trade,5,49,1134.85
+SKU-0099,IT Item 099,IT Accessories,Bengaluru-WH1,VND-06,Coastal Tech Trade,148,58,1794.3
+SKU-0100,Networking Item 100,Networking,Hyderabad-WH1,VND-01,Deccan Supply Co.,86,54,480.37
+SKU-0101,Packaging Item 101,Packaging,Hyderabad-WH2,VND-03,Bharat Electronics Hub,173,75,3974.16
+SKU-0102,Office Item 102,Office Supplies,Bengaluru-WH1,VND-05,Narmada Logistics,147,58,4200.57
+SKU-0103,Packaging Item 103,Packaging,Hyderabad-WH2,VND-04,Sahyadri Packaging,20,23,2656.08
+SKU-0104,Networking Item 104,Networking,Bengaluru-WH1,VND-04,Sahyadri Packaging,79,71,2131.05
+SKU-0105,Networking Item 105,Networking,Hyderabad-WH2,VND-03,Bharat Electronics Hub,72,50,165.13
+SKU-0106,Packaging Item 106,Packaging,Bengaluru-WH1,VND-01,Deccan Supply Co.,56,40,639.31
+SKU-0107,Spare Item 107,Spare Parts,Hyderabad-WH1,VND-05,Narmada Logistics,45,32,2342.79
+SKU-0108,IT Item 108,IT Accessories,Hyderabad-WH1,VND-06,Coastal Tech Trade,42,50,1307.6
+SKU-0109,Packaging Item 109,Packaging,Bengaluru-WH1,VND-05,Narmada Logistics,0,53,2216.55
+SKU-0110,IT Item 110,IT Accessories,Hyderabad-WH2,VND-04,Sahyadri Packaging,62,23,3632.99
+SKU-0111,Networking Item 111,Networking,Bengaluru-WH1,VND-05,Narmada Logistics,189,75,1449.12
+SKU-0112,Networking Item 112,Networking,Hyderabad-WH2,VND-04,Sahyadri Packaging,106,43,3416.87
+SKU-0113,IT Item 113,IT Accessories,Hyderabad-WH1,VND-03,Bharat Electronics Hub,58,28,634.81
+SKU-0114,Networking Item 114,Networking,Hyderabad-WH1,VND-02,Kaveri Components,89,72,2106.41
+SKU-0115,Office Item 115,Office Supplies,Hyderabad-WH1,VND-04,Sahyadri Packaging,99,79,2155.19
+SKU-0116,Office Item 116,Office Supplies,Bengaluru-WH1,VND-01,Deccan Supply Co.,192,74,486.37
+SKU-0117,Spare Item 117,Spare Parts,Hyderabad-WH1,VND-05,Narmada Logistics,0,56,2884.83
+SKU-0118,IT Item 118,IT Accessories,Hyderabad-WH1,VND-05,Narmada Logistics,29,31,182.74
+SKU-0119,Packaging Item 119,Packaging,Hyderabad-WH2,VND-02,Kaveri Components,8,61,1499.66
+SKU-0120,IT Item 120,IT Accessories,Hyderabad-WH1,VND-06,Coastal Tech Trade,65,54,4073.92
