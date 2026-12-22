@@ -1,0 +1,501 @@
+order_id,order_date,customer_id,customer_name,city,state,category,product_name,quantity,unit_price_inr,unit_cost_inr,discount_pct,sales_channel,payment_mode,order_status
+ORD-1006,2025-07-02,CUST-0083,Customer_083,Bengaluru,Karnataka,Personal Care,Electric Trimmer,2,1399,881.99,15,Mobile App,UPI,Delivered
+ORD-1459,2025-03-09,CUST-0113,Customer_113,Mumbai,Maharashtra,Home & Kitchen,Water Bottle 1L,1,599,333.1,0,mobile app,Credit Card,Cancelled
+ORD-1239,2025-08-31,CUST-0116,Customer_116,Delhi,Delhi,Home & Kitchen,Water Bottle 1L,1,599,419.72,20,mobile app,Net Banking,Delivered
+ORD-1080,2025-08-30,CUST-0001,Customer_001,Hyderabad,Telangana,Apparel,Running Shoes,1,2799,1855.58,0,Web,Net Banking,Delivered
+ORD-1442,2025-12-31,CUST-0109,Customer_109,Delhi,Delhi,Electronics,USB-C Hub,1,1299,720.89,0,mobile app,Net Banking,Delivered
+ORD-1447,2025-06-11,CUST-0093,Customer_093,Chennai,Tamil Nadu,Home & Kitchen,Desk Lamp,1,899,636.2,10,mobile app,Debit Card,Delivered
+ORD-1178,2025-08-01,CUST-0060,Customer_060,Kolkata,West Bengal,Electronics,Bluetooth Speaker,1,2499,1534.3,20,mobile app,UPI,Delivered
+ORD-1240,2025-10-27,CUST-0075,Customer_075,Bengaluru,Karnataka,Apparel,Running Shoes,4,2799,2003.47,20,Mobile App,Net Banking,Returned
+ORD-1038,2025-06-25,CUST-0068,Customer_068,Pune,Maharashtra,Personal Care,Skincare Kit,1,1599,1111.14,5,Marketplace,Debit Card,Cancelled
+ORD-1324,2025-01-17,CUST-0041,Customer_041,Kolkata,West Bengal,Apparel,Backpack 30L,1,1499,884.64,5,mobile app,UPI,Cancelled
+ORD-1368,2025-07-13,CUST-0072,Customer_072,Hyderabad,Telangana,Home & Kitchen,Air Fryer 4L,1,4999,2761.52,5,Web,Net Banking,Delivered
+ORD-1019,2025-03-28,CUST-0063,Customer_063,Chennai,Tamil Nadu,Apparel,Denim Jacket,1,2199,1422.48,10,Marketplace,Debit Card,Delivered
+ORD-1135,2025-12-05,CUST-0025,Customer_025,Delhi,Delhi,Electronics,USB-C Hub,1,1299,910.45,20,Marketplace,Debit Card,Delivered
+ORD-1123,2025-07-03,CUST-0075,Customer_075,Bengaluru,Karnataka,Apparel,Backpack 30L,1,1499,1075.63,0,Mobile App,COD,Delivered
+ORD-1280,2025-07-13,CUST-0056,Customer_056,Hyderabad,Telangana,Home & Kitchen,Water Bottle 1L,1,599,353.37,0,Mobile App,Debit Card,Delivered
+ORD-1020,2025-08-26,CUST-0072,Customer_072,Hyderabad,Telangana,Apparel,Cotton T-Shirt,1,499,281.71,0,Marketplace,COD,Returned
+ORD-1255,2025-11-02,CUST-0014,Customer_014,Chennai,Tamil Nadu,Personal Care,Skincare Kit,1,1599,1062.03,5,mobile app,UPI,Delivered
+ORD-1237,2025-07-17,CUST-0116,Customer_116,Delhi,Delhi,Home & Kitchen,Desk Lamp,1,899,501.87,20,Marketplace,Net Banking,Delivered
+ORD-1041,2025-06-22,CUST-0037,Customer_037,Mumbai,Maharashtra,Personal Care,Skincare Kit,1,1599,1060.72,5,Marketplace,Debit Card,Cancelled
+ORD-1184,2025-07-10,CUST-0067,Customer_067,Delhi,Delhi,Electronics,Wireless Earbuds,1,1899,1187.6,20,Mobile App,UPI,Delivered
+ORD-1058,2025-03-30,CUST-0058,Customer_058,Hyderabad,Telangana,Apparel,Backpack 30L,1,1499,970.75,,Marketplace,Net Banking,Returned
+ORD-1454,2025-07-14,CUST-0073,Customer_073,Kolkata,West Bengal,Home & Kitchen,Desk Lamp,1,899,498.85,0,mobile app,Credit Card,Returned
+ORD-1238,2025-04-18,CUST-0033,Customer_033,Mumbai,Maharashtra,Personal Care,Skincare Kit,2,1599,1016.48,5,Marketplace,COD,Returned
+ORD-1144,2025-04-09,CUST-0102,Customer_102,Mumbai,Maharashtra,Apparel,Denim Jacket,4,2199,1331.28,0,mobile app,COD,Delivered
+ORD-1340,2025-08-24,CUST-0046,Customer_046,Delhi,Delhi,Apparel,Cotton T-Shirt,1,499,301.83,5,Marketplace,UPI,Delivered
+ORD-1056,2025-06-16,CUST-0103,Customer_103,Pune,Maharashtra,Electronics,Bluetooth Speaker,1,2499,1482.73,20,Mobile App,COD,Delivered
+ORD-1283,2025-10-07,CUST-0031,Customer_031,Bengaluru,Karnataka,Personal Care,Electric Trimmer,2,1399,929.77,0,Marketplace,Net Banking,Delivered
+ORD-1485,2025-12-22,CUST-0089,Customer_089,Kolkata,West Bengal,Personal Care,Hair Dryer,3,1099,611.36,0,mobile app,COD,Cancelled
+ORD-1335,2025-06-28,CUST-0117,Customer_117,Mumbai,Maharashtra,Apparel,Backpack 30L,2,1499,1027.42,20,Web,UPI,Delivered
+ORD-1152,2025-05-29,CUST-0017,Customer_017,Hyderabad,Telangana,Home & Kitchen,Air Fryer 4L,1,4999,2846.29,10,Marketplace,Net Banking,Cancelled
+ORD-1092,2025-06-18,CUST-0135,Customer_135,Delhi,Delhi,Personal Care,Skincare Kit,1,1599,1054.06,5,Marketplace,COD,Cancelled
+ORD-1396,2025-09-17,CUST-0007,Customer_007,Bengaluru,Karnataka,Personal Care,Hair Dryer,3,1099,639.0,10,mobile app,COD,Cancelled
+ORD-1284,2025-09-02,CUST-0121,Customer_121,Chennai,Tamil Nadu,Apparel,Running Shoes,1,2799,1738.87,0,mobile app,Debit Card,Delivered
+ORD-1407,2025-12-11,CUST-0140,Customer_140,Kolkata,West Bengal,Apparel,Backpack 30L,1,1499,1071.53,5,Mobile App,Net Banking,Cancelled
+ORD-1338,2025-09-04,CUST-0056,Customer_056,Hyderabad,Telangana,Personal Care,Electric Trimmer,1,1399,912.17,15,Mobile App,Net Banking,Delivered
+ORD-1187,2025-09-18,CUST-0092,Customer_092,Bengaluru,Karnataka,Personal Care,Electric Trimmer,3,1399,845.94,15,mobile app,Credit Card,Delivered
+ORD-1103,2025-08-09,CUST-0137,Customer_137,Delhi,Delhi,Apparel,Denim Jacket,2,2199,1333.28,5,Web,COD,Returned
+ORD-1128,2025-05-15,CUST-0098,Customer_098,Delhi,Delhi,Apparel,Backpack 30L,1,1499,1049.42,15,Marketplace,UPI,Cancelled
+ORD-1472,2025-04-19,CUST-0138,Customer_138,Kolkata,West Bengal,Electronics,Bluetooth Speaker,-2,2499,1575.81,0,Web,UPI,Delivered
+ORD-1359,2025-05-21,CUST-0016,Customer_016,Mumbai,Maharashtra,Home & Kitchen,Water Bottle 1L,3,599,411.92,20,Mobile App,Credit Card,Delivered
+ORD-1434,2025-08-14,CUST-0092,Customer_092,Bengaluru,Karnataka,Apparel,Cotton T-Shirt,-2,499,294.35,0,mobile app,Net Banking,Delivered
+ORD-1262,2025-06-24,CUST-0140,Customer_140,Kolkata,West Bengal,Personal Care,Skincare Kit,1,1599,1057.05,15,Web,Net Banking,Delivered
+ORD-1387,2025-11-19,CUST-0023,Customer_023,Kolkata,West Bengal,Apparel,Backpack 30L,1,1499,884.5,15,Web,Net Banking,Delivered
+ORD-1112,2025-12-20,CUST-0140,Customer_140,Kolkata,West Bengal,Personal Care,Hair Dryer,3,1099,655.42,10,Web,,Delivered
+ORD-1331,2025-07-31,CUST-0113,Customer_113,Mumbai,Maharashtra,Personal Care,Skincare Kit,1,1599,1120.72,10,Marketplace,COD,Delivered
+ORD-1421,2025-01-27,CUST-0020,Customer_020,Hyderabad,Telangana,Personal Care,Electric Trimmer,1,1399,777.25,0,Web,,Delivered
+ORD-1169,19/09/2025,CUST-0093,Customer_093,Chennai,Tamil Nadu,Home & Kitchen,Desk Lamp,3,899,558.77,15,Mobile App,COD,Delivered
+ORD-1291,2025-04-25,CUST-0122,Customer_122,Bengaluru,Karnataka,Electronics,Mechanical Keyboard,1,3299,1872.74,0,Mobile App,UPI,Cancelled
+ORD-1272,2025-07-25,CUST-0102,Customer_102,Mumbai,Maharashtra,Home & Kitchen,Electric Kettle,2,1199,819.07,10,Mobile App,UPI,Delivered
+ORD-1449,05/12/2025,CUST-0042,Customer_042,Bengaluru,Karnataka,Apparel,Cotton T-Shirt,1,499,336.31,15,mobile app,COD,Cancelled
+ORD-1403,2025-06-25,CUST-0134,Customer_134,Chennai,Tamil Nadu,Apparel,Denim Jacket,1,2199,1450.96,20,mobile app,COD,Returned
+ORD-1276,2025-04-11,CUST-0133,Customer_133,Kolkata,West Bengal,Electronics,Wireless Earbuds,-1,1899,1312.32,20,mobile app,Debit Card,Delivered
+ORD-1160,2025-09-13,CUST-0101,Customer_101,Hyderabad,Telangana,Home & Kitchen,Air Fryer 4L,2,4999,3133.57,10,Web,COD,Returned
+ORD-1414,2025-05-13,CUST-0121,Customer_121,Chennai,Tamil Nadu,Apparel,Denim Jacket,1,2199,1450.49,20,Web,UPI,Delivered
+ORD-1117,2025-08-16,CUST-0130,Customer_130,Bengaluru,Karnataka,Home & Kitchen,Water Bottle 1L,1,599,374.44,15,Mobile App,Net Banking,Delivered
+ORD-1034,2025-08-22,CUST-0131,Customer_131,Mumbai,Maharashtra,Personal Care,Electric Trimmer,4,1399,878.09,0,Mobile App,COD,Delivered
+ORD-1386,2025-04-25,CUST-0073,Customer_073,Kolkata,West Bengal,Personal Care,Skincare Kit,1,1599,1053.37,0,Marketplace,COD,Delivered
+ORD-1285,2025-12-16,CUST-0026,Customer_026,Hyderabad,Telangana,Apparel,Running Shoes,1,2799,1632.74,10,Mobile App,COD,Delivered
+ORD-1348,2025-07-22,CUST-0070,Customer_070,Mumbai,Maharashtra,Electronics,Mechanical Keyboard,3,3299,2067.89,5,mobile app,Credit Card,Returned
+ORD-1246,2025-10-03,CUST-0078,Customer_078,Hyderabad,Telangana,Apparel,Cotton T-Shirt,2,499,319.02,5,Mobile App,Net Banking,Delivered
+ORD-1352,2025-05-17,CUST-0132,Customer_132,Bengaluru,Karnataka,Home & Kitchen,Air Fryer 4L,1,4999,2869.75,5,mobile app,Net Banking,Delivered
+ORD-1481,2025-03-23,CUST-0107,Customer_107,Chennai,Tamil Nadu,Home & Kitchen,Desk Lamp,1,899,520.62,15,mobile app,Debit Card,Cancelled
+ORD-1161,2025-09-14,CUST-0001,Customer_001,Hyderabad,Telangana,Electronics,Mechanical Keyboard,2,3299,2015.35,20,Web,Net Banking,Delivered
+ORD-1398,2025-03-22,CUST-0014,Customer_014,Chennai,Tamil Nadu,Personal Care,Electric Trimmer,1,1399,856.39,0,Mobile App,Net Banking,Cancelled
+ORD-1219,18/05/2025,CUST-0041,Customer_041,Kolkata,West Bengal,Electronics,USB-C Hub,2,1299,809.28,20,Marketplace,COD,Delivered
+ORD-1009,2025-11-09,CUST-0082,Customer_082,Kolkata,West Bengal,Personal Care,Skincare Kit,1,1599,1081.6,0,Marketplace,COD,Delivered
+ORD-1423,2025-07-05,CUST-0018,Customer_018,Mumbai,Maharashtra,Electronics,USB-C Hub,2,1299,752.38,5,Web,UPI,Delivered
+ORD-1089,2025-09-09,CUST-0100,Customer_100,Bengaluru,Karnataka,Electronics,Bluetooth Speaker,2,2499,1564.04,20,mobile app,COD,Delivered
+ORD-1197,2025-06-29,CUST-0019,Customer_019,Mumbai,Maharashtra,Home & Kitchen,Desk Lamp,1,899,578.06,0,Web,Debit Card,Returned
+ORD-1201,2025-05-10,CUST-0058,Customer_058,Hyderabad,Telangana,Electronics,USB-C Hub,2,1299,735.8,20,mobile app,Net Banking,Delivered
+ORD-1172,2025-06-15,CUST-0045,Customer_045,Chennai,Tamil Nadu,Electronics,USB-C Hub,2,1299,824.07,0,mobile app,Net Banking,Returned
+ORD-1321,2025-11-28,CUST-0124,Customer_124,Hyderabad,Telangana,Home & Kitchen,Electric Kettle,1,1199,766.83,20,mobile app,Credit Card,Delivered
+ORD-1253,2025-11-30,CUST-0101,Customer_101,Hyderabad,Telangana,Apparel,Running Shoes,1,2799,1847.76,20,Web,Net Banking,Returned
+ORD-1269,2025-10-01,CUST-0026,Customer_026,Hyderabad,Telangana,Home & Kitchen,Air Fryer 4L,1,4999,3522.87,0,Web,Debit Card,Returned
+ORD-1208,2025-07-22,CUST-0125,Customer_125,  hyderabad  ,Telangana,Apparel,Cotton T-Shirt,1,499,280.02,0,Marketplace,Credit Card,Returned
+ORD-1411,2025-07-13,CUST-0107,Customer_107,Chennai,Tamil Nadu,Apparel,Running Shoes,2,2799,1886.14,10,Marketplace,Credit Card,Returned
+ORD-1027,2025-08-07,CUST-0121,Customer_121,Chennai,Tamil Nadu,Electronics,USB-C Hub,1,1299,869.69,5,Marketplace,UPI,Cancelled
+ORD-1373,2025-09-12,CUST-0047,Customer_047,Mumbai,Maharashtra,Electronics,Wireless Earbuds,2,1899,1177.21,0,Web,,Delivered
+ORD-1409,2025-07-06,CUST-0072,Customer_072,Hyderabad,Telangana,Electronics,Wireless Earbuds,1,1899,1263.03,10,Web,Net Banking,Delivered
+ORD-1188,2025-12-07,CUST-0121,Customer_121,Chennai,Tamil Nadu,Apparel,Running Shoes,4,2799,1657.39,0,Mobile App,Debit Card,Returned
+ORD-1275,2025-12-25,CUST-0131,Customer_131,Mumbai,Maharashtra,Home & Kitchen,Water Bottle 1L,2,599,353.81,5,Web,Credit Card,Delivered
+ORD-1417,2025-09-05,CUST-0043,Customer_043,Mumbai,Maharashtra,Apparel,Backpack 30L,2,1499,1028.28,20,mobile app,Debit Card,Delivered
+ORD-1406,2025-09-02,CUST-0038,Customer_038,Pune,Maharashtra,Personal Care,Skincare Kit,4,1599,961.42,15,Web,COD,Delivered
+ORD-1095,2025-07-19,CUST-0008,Customer_008,Mumbai,Maharashtra,Electronics,Bluetooth Speaker,2,2499,1551.43,15,Web,COD,Cancelled
+ORD-1039,2025-06-10,CUST-0074,Customer_074,Bengaluru,Karnataka,Electronics,Mechanical Keyboard,4,3299,2209.21,20,Web,COD,Delivered
+ORD-1384,2025-05-24,CUST-0103,Customer_103,Pune,Maharashtra,Electronics,USB-C Hub,1,1299,883.21,0,Mobile App,Debit Card,Delivered
+ORD-1262,2025-06-24,CUST-0140,Customer_140,Kolkata,West Bengal,Personal Care,Skincare Kit,1,1599,1057.05,15,Web,Net Banking,Delivered
+ORD-1164,2025-07-29,CUST-0079,Customer_079,Pune,Maharashtra,Personal Care,Skincare Kit,1,1599,879.75,0,Marketplace,,Delivered
+ORD-1171,2025-10-08,CUST-0101,Customer_101,Hyderabad,Telangana,Electronics,Bluetooth Speaker,2,2499,1779.49,20,Mobile App,UPI,Delivered
+ORD-1108,2025-04-08,CUST-0089,Customer_089,Kolkata,West Bengal,Apparel,Cotton T-Shirt,1,499,281.15,20,Marketplace,Debit Card,Cancelled
+ORD-1091,2025-05-28,CUST-0052,Customer_052,Kolkata,West Bengal,Home & Kitchen,Desk Lamp,1,899,581.91,15,Marketplace,Net Banking,Delivered
+ORD-1430,2025-07-26,CUST-0134,Customer_134,Chennai,Tamil Nadu,Personal Care,Electric Trimmer,1,1399,887.87,,mobile app,Net Banking,Delivered
+ORD-1155,2025-01-20,CUST-0092,Customer_092,Bengaluru,Karnataka,Personal Care,Hair Dryer,1,1099,784.52,10,Marketplace,COD,Cancelled
+ORD-1160,2025-09-13,CUST-0101,Customer_101,Hyderabad,Telangana,Home & Kitchen,Air Fryer 4L,2,4999,3133.57,10,Web,COD,Returned
+ORD-1029,2025-07-02,CUST-0120,Customer_120,Delhi,Delhi,Personal Care,Electric Trimmer,1,1399,873.56,10,Web,COD,Cancelled
+ORD-1389,2025-08-12,CUST-0065,Customer_065,Kolkata,West Bengal,Personal Care,Hair Dryer,1,1099,777.24,0,Mobile App,Credit Card,Delivered
+ORD-1200,2025-10-21,CUST-0079,Customer_079,Pune,Maharashtra,Personal Care,Electric Trimmer,3,1399,791.13,5,Marketplace,Credit Card,Delivered
+ORD-1357,2025-11-19,CUST-0063,Customer_063,Chennai,Tamil Nadu,Home & Kitchen,Desk Lamp,1,899,526.28,5,Marketplace,COD,Returned
+ORD-1428,2025-09-04,CUST-0070,Customer_070,Mumbai,Maharashtra,Personal Care,Electric Trimmer,1,1399,995.42,15,Marketplace,Net Banking,Delivered
+ORD-1451,2025-09-07,CUST-0106,Customer_106,Mumbai,Maharashtra,Personal Care,Electric Trimmer,3,1399,831.45,0,mobile app,Debit Card,Delivered
+ORD-1114,2025-06-06,CUST-0064,Customer_064,Pune,Maharashtra,Apparel,Denim Jacket,1,2199,1566.1,5,mobile app,Net Banking,Cancelled
+ORD-1134,18/05/2025,CUST-0058,Customer_058,Hyderabad,Telangana,Electronics,Wireless Earbuds,1,1899,1166.21,10,Marketplace,UPI,Cancelled
+ORD-1170,2025-05-27,CUST-0102,Customer_102,Mumbai,Maharashtra,Apparel,Denim Jacket,1,2199,1240.26,10,Mobile App,Debit Card,Delivered
+ORD-1104,2025-09-13,CUST-0068,Customer_068,Pune,Maharashtra,Home & Kitchen,Electric Kettle,1,1199,766.3,0,Marketplace,Credit Card,Cancelled
+ORD-1316,2025-07-05,CUST-0039,Customer_039,Chennai,Tamil Nadu,Home & Kitchen,Water Bottle 1L,1,599,431.01,20,Marketplace,Net Banking,Returned
+ORD-1261,2025-08-10,CUST-0053,Customer_053,Bengaluru,Karnataka,Apparel,Denim Jacket,1,2199,1539.0,10,Web,Debit Card,Delivered
+ORD-1050,2025-02-16,CUST-0092,Customer_092,Bengaluru,Karnataka,Personal Care,Electric Trimmer,1,1399,995.15,0,Marketplace,UPI,Cancelled
+ORD-1204,2025-07-02,CUST-0018,Customer_018,Mumbai,Maharashtra,Personal Care,Skincare Kit,1,1599,1112.31,5,Marketplace,UPI,Cancelled
+ORD-1181,2025-05-01,CUST-0028,Customer_028,Pune,Maharashtra,Electronics,USB-C Hub,1,1299,804.22,5,mobile app,Credit Card,Delivered
+ORD-1166,2025-06-01,CUST-0037,Customer_037,Mumbai,Maharashtra,Electronics,USB-C Hub,1,1299,761.5,20,Mobile App,COD,Returned
+ORD-1049,2025-09-05,CUST-0107,Customer_107,Chennai,Tamil Nadu,Electronics,Mechanical Keyboard,2,3299,1832.8,5,mobile app,Credit Card,Delivered
+ORD-1140,2025-05-05,CUST-0034,Customer_034,Bengaluru,Karnataka,Home & Kitchen,Desk Lamp,1,899,572.77,15,Web,UPI,Delivered
+ORD-1392,2025-07-08,CUST-0016,Customer_016,Mumbai,Maharashtra,Home & Kitchen,Electric Kettle,3,1199,744.7,10,mobile app,Credit Card,Delivered
+ORD-1176,2025-09-29,CUST-0031,Customer_031,Bengaluru,Karnataka,Electronics,USB-C Hub,1,1299,931.18,15,Marketplace,UPI,Delivered
+ORD-1333,2025-05-15,CUST-0013,Customer_013,Hyderabad,Telangana,Apparel,Denim Jacket,1,2199,1498.67,5,mobile app,COD,Delivered
+ORD-1377,2025-03-02,CUST-0027,Customer_027,  mumbai  ,Maharashtra,Electronics,Wireless Earbuds,1,1899,1295.37,5,Web,COD,Delivered
+ORD-1086,2025-09-26,CUST-0114,Customer_114,Hyderabad,Telangana,Personal Care,Hair Dryer,2,1099,719.32,5,Marketplace,Debit Card,Cancelled
+ORD-1465,2025-09-14,CUST-0025,Customer_025,Delhi,Delhi,Home & Kitchen,Desk Lamp,1,899,567.26,10,Marketplace,UPI,Delivered
+ORD-1107,2025-11-15,CUST-0077,Customer_077,Kolkata,West Bengal,Apparel,Running Shoes,2,2799,1690.31,10,mobile app,Net Banking,Cancelled
+ORD-1198,2025-06-14,CUST-0112,Customer_112,Hyderabad,Telangana,Electronics,Wireless Earbuds,1,1899,1176.58,0,mobile app,Debit Card,Delivered
+ORD-1004,2025-08-11,CUST-0051,Customer_051,Hyderabad,Telangana,Personal Care,Hair Dryer,3,1099,720.87,5,Web,Debit Card,Returned
+ORD-1241,2025-09-10,CUST-0107,Customer_107,Chennai,Tamil Nadu,Apparel,Denim Jacket,2,2199,1249.25,15,Marketplace,Credit Card,Delivered
+ORD-1301,03/06/2025,CUST-0056,Customer_056,Hyderabad,Telangana,Home & Kitchen,Desk Lamp,1,899,615.86,0,Web,COD,Delivered
+ORD-1125,2025-12-07,CUST-0077,Customer_077,Kolkata,West Bengal,Home & Kitchen,Desk Lamp,3,899,557.52,15,Marketplace,Net Banking,Returned
+ORD-1401,2025-12-06,CUST-0049,Customer_049,Bengaluru,Karnataka,Personal Care,Hair Dryer,1,1099,658.33,0,Web,UPI,Delivered
+ORD-1113,2025-10-19,CUST-0076,Customer_076,Mumbai,Maharashtra,Home & Kitchen,Water Bottle 1L,2,599,420.8,20,Marketplace,Net Banking,Delivered
+ORD-1195,2025-04-07,CUST-0115,Customer_115,Chennai,Tamil Nadu,Apparel,Running Shoes,1,2799,1706.22,0,Web,UPI,Delivered
+ORD-1456,2025-12-31,CUST-0091,Customer_091,Kolkata,West Bengal,Electronics,Wireless Earbuds,1,1899,1167.43,15,Marketplace,Debit Card,Delivered
+ORD-1101,2025-03-21,CUST-0031,Customer_031,Bengaluru,Karnataka,Electronics,Mechanical Keyboard,1,3299,2127.3,5,mobile app,Credit Card,Delivered
+ORD-1289,2025-04-23,CUST-0019,Customer_019,Mumbai,Maharashtra,Home & Kitchen,Air Fryer 4L,1,4999,3304.4,5,mobile app,Net Banking,Cancelled
+ORD-1344,2025-12-20,CUST-0003,Customer_003,Delhi,Delhi,Home & Kitchen,Air Fryer 4L,1,4999,3011.0,0,mobile app,UPI,Delivered
+ORD-1045,2025-09-09,CUST-0094,Customer_094,Chennai,Tamil Nadu,Apparel,Running Shoes,1,2799,1999.76,10,mobile app,Debit Card,Delivered
+ORD-1475,2025-07-21,CUST-0107,Customer_107,Chennai,Tamil Nadu,Electronics,Mechanical Keyboard,2,3299,2008.93,20,Marketplace,UPI,Delivered
+ORD-1351,2025-01-25,CUST-0080,Customer_080,Delhi,Delhi,Apparel,Running Shoes,1,2799,1675.81,0,mobile app,,Cancelled
+ORD-1122,2025-11-14,CUST-0026,Customer_026,Hyderabad,Telangana,Electronics,Mechanical Keyboard,1,3299,2303.61,20,Mobile App,UPI,Delivered
+ORD-1177,2025-07-13,CUST-0095,Customer_095,Delhi,Delhi,Apparel,Backpack 30L,2,1499,942.67,0,Marketplace,,Cancelled
+ORD-1419,2025-10-09,CUST-0030,Customer_030,Chennai,Tamil Nadu,Personal Care,Hair Dryer,1,1099,776.97,0,Marketplace,Debit Card,Delivered
+ORD-1318,2025-05-07,CUST-0135,Customer_135,Delhi,Delhi,Home & Kitchen,Electric Kettle,1,1199,725.37,10,Web,UPI,Cancelled
+ORD-1313,2025-07-17,CUST-0071,Customer_071,Hyderabad,Telangana,Home & Kitchen,Electric Kettle,1,1199,691.27,5,mobile app,Debit Card,Returned
+ORD-1118,2025-08-28,CUST-0117,Customer_117,Mumbai,Maharashtra,Electronics,Mechanical Keyboard,2,3299,2220.09,5,Marketplace,Debit Card,Delivered
+ORD-1323,03/09/2025,CUST-0026,Customer_026,Hyderabad,Telangana,Personal Care,Skincare Kit,1,1599,933.51,0,Marketplace,Net Banking,Cancelled
+ORD-1148,2025-11-17,CUST-0057,Customer_057,Kolkata,West Bengal,Apparel,Denim Jacket,1,2199,1429.48,20,Mobile App,Debit Card,Delivered
+ORD-1245,2025-05-29,CUST-0068,Customer_068,Pune,Maharashtra,Home & Kitchen,Air Fryer 4L,1,4999,3352.57,10,Mobile App,UPI,Delivered
+ORD-1189,2025-06-30,CUST-0100,Customer_100,Bengaluru,Karnataka,Home & Kitchen,Water Bottle 1L,1,599,411.55,5,mobile app,Net Banking,Delivered
+ORD-1319,2025-06-26,CUST-0079,Customer_079,Pune,Maharashtra,Apparel,Denim Jacket,2,2199,1226.23,10,Mobile App,Credit Card,Cancelled
+ORD-1437,2025-10-19,CUST-0020,Customer_020,Hyderabad,Telangana,Home & Kitchen,Air Fryer 4L,1,4999,3596.07,5,Marketplace,Credit Card,Returned
+ORD-1469,2025-08-07,CUST-0116,Customer_116,Delhi,Delhi,Apparel,Backpack 30L,4,1499,878.24,0,Web,,Delivered
+ORD-1088,2025-09-23,CUST-0040,Customer_040,Mumbai,Maharashtra,Apparel,Backpack 30L,1,1499,970.7,0,mobile app,COD,Delivered
+ORD-1223,2025-03-25,CUST-0006,Customer_006,Mumbai,Maharashtra,Electronics,Mechanical Keyboard,1,3299,2121.38,0,Marketplace,Credit Card,Delivered
+ORD-1379,2025-07-05,CUST-0092,Customer_092,Bengaluru,Karnataka,Apparel,Denim Jacket,1,2199,1243.34,20,mobile app,UPI,Delivered
+ORD-1444,2025-05-08,CUST-0135,Customer_135,Delhi,Delhi,Personal Care,Hair Dryer,1,1099,748.91,0,mobile app,Debit Card,Returned
+ORD-1354,2025-11-08,CUST-0051,Customer_051,Hyderabad,Telangana,Electronics,Mechanical Keyboard,1,3299,2270.32,0,Marketplace,UPI,Delivered
+ORD-1450,2025-04-13,CUST-0035,Customer_035,Delhi,Delhi,Personal Care,Hair Dryer,2,1099,712.03,5,Web,Credit Card,Delivered
+ORD-1186,2025-10-13,CUST-0128,Customer_128,Pune,Maharashtra,Personal Care,Hair Dryer,1,1099,630.09,10,Mobile App,Net Banking,Delivered
+ORD-1036,2025-04-22,CUST-0083,Customer_083,Bengaluru,Karnataka,Home & Kitchen,Desk Lamp,1,899,501.12,10,Marketplace,COD,Delivered
+ORD-1304,2025-08-22,CUST-0048,Customer_048,Chennai,Tamil Nadu,Apparel,Backpack 30L,-2,1499,1045.56,5,Mobile App,UPI,Returned
+ORD-1102,2025-12-19,CUST-0122,Customer_122,Bengaluru,Karnataka,Personal Care,Hair Dryer,2,1099,630.57,15,mobile app,Credit Card,Delivered
+ORD-1346,2025-12-25,CUST-0106,Customer_106,Mumbai,Maharashtra,Electronics,Bluetooth Speaker,1,2499,1508.49,20,Web,Credit Card,Returned
+ORD-1282,01/11/2025,CUST-0047,Customer_047,Mumbai,Maharashtra,Apparel,Denim Jacket,1,2199,1257.39,15,Marketplace,COD,Returned
+ORD-1018,2025-11-19,CUST-0118,Customer_118,Chennai,Tamil Nadu,Home & Kitchen,Desk Lamp,1,899,642.0,15,mobile app,Net Banking,Returned
+ORD-1145,2025-11-26,CUST-0007,Customer_007,Bengaluru,Karnataka,Personal Care,Skincare Kit,1,1599,1105.42,5,Web,COD,Cancelled
+ORD-1137,2025-03-25,CUST-0099,Customer_099,Mumbai,Maharashtra,Electronics,Bluetooth Speaker,1,2499,1473.07,10,Web,Debit Card,Returned
+ORD-1429,2025-04-27,CUST-0035,Customer_035,Delhi,Delhi,Electronics,Wireless Earbuds,2,1899,1263.36,10,Mobile App,COD,Returned
+ORD-1349,2025-12-15,CUST-0114,Customer_114,Hyderabad,Telangana,Electronics,Mechanical Keyboard,3,3299,1921.13,0,Marketplace,Net Banking,Delivered
+ORD-1360,2025-08-28,CUST-0082,Customer_082,Kolkata,West Bengal,Apparel,Denim Jacket,2,2199,1579.65,5,Web,Net Banking,Returned
+ORD-1329,2025-07-03,CUST-0060,Customer_060,Kolkata,West Bengal,Home & Kitchen,Electric Kettle,1,1199,818.4,20,Mobile App,Net Banking,Returned
+ORD-1150,2025-06-30,CUST-0030,Customer_030,Chennai,Tamil Nadu,Apparel,Cotton T-Shirt,2,499,353.34,0,Mobile App,Net Banking,Delivered
+ORD-1055,2025-07-31,CUST-0084,Customer_084,Bengaluru,Karnataka,Apparel,Denim Jacket,1,2199,1246.53,10,Web,Net Banking,Cancelled
+ORD-1162,2025-07-30,CUST-0087,Customer_087,Hyderabad,Telangana,Home & Kitchen,Desk Lamp,2,899,610.95,20,Web,UPI,Cancelled
+ORD-1090,2025-12-03,CUST-0023,Customer_023,Kolkata,West Bengal,Apparel,Backpack 30L,2,1499,962.61,15,mobile app,Credit Card,Cancelled
+ORD-1098,2025-05-24,CUST-0108,Customer_108,Bengaluru,Karnataka,Home & Kitchen,Air Fryer 4L,3,4999,3015.2,20,Mobile App,COD,Returned
+ORD-1065,2025-07-06,CUST-0080,Customer_080,Delhi,Delhi,Home & Kitchen,Air Fryer 4L,2,4999,3183.27,0,Web,Net Banking,Returned
+ORD-1466,2025-07-17,CUST-0088,Customer_088,Kolkata,West Bengal,Home & Kitchen,Water Bottle 1L,3,599,393.56,15,Web,Debit Card,Delivered
+ORD-1070,2025-12-14,CUST-0014,Customer_014,Chennai,Tamil Nadu,Apparel,Cotton T-Shirt,1,499,332.0,15,mobile app,Debit Card,Cancelled
+ORD-1426,2025-10-03,CUST-0122,Customer_122,Bengaluru,Karnataka,Home & Kitchen,Electric Kettle,4,1199,796.44,10,Marketplace,COD,Returned
+ORD-1279,2025-08-06,CUST-0081,Customer_081,Hyderabad,Telangana,Apparel,Cotton T-Shirt,2,499,295.51,5,Web,COD,Cancelled
+ORD-1254,2025-04-14,CUST-0022,Customer_022,Pune,Maharashtra,Home & Kitchen,Air Fryer 4L,1,4999,3473.05,20,Mobile App,Credit Card,Delivered
+ORD-1043,2025-03-29,CUST-0102,Customer_102,Mumbai,Maharashtra,Electronics,Wireless Earbuds,3,1899,1204.81,20,mobile app,Credit Card,Returned
+ORD-1443,2025-04-16,CUST-0022,Customer_022,Pune,Maharashtra,Apparel,Cotton T-Shirt,3,499,350.52,10,Web,COD,Cancelled
+ORD-1075,2025-06-22,CUST-0113,Customer_113,Mumbai,Maharashtra,Apparel,Denim Jacket,1,2199,1570.67,10,Mobile App,Net Banking,Delivered
+ORD-1310,2025-12-27,CUST-0092,Customer_092,Bengaluru,Karnataka,Personal Care,Skincare Kit,2,1599,924.79,0,Mobile App,Net Banking,Delivered
+ORD-1222,2025-07-08,CUST-0034,Customer_034,Bengaluru,Karnataka,Electronics,USB-C Hub,1,1299,858.11,20,Web,COD,Cancelled
+ORD-1001,2025-08-12,CUST-0064,Customer_064,Pune,Maharashtra,Home & Kitchen,Electric Kettle,1,1199,834.46,0,Mobile App,Credit Card,Delivered
+ORD-1011,2025-04-05,CUST-0105,Customer_105,Mumbai,Maharashtra,Personal Care,Electric Trimmer,1,1399,862.08,10,Web,Net Banking,Delivered
+ORD-1116,2025-05-26,CUST-0096,Customer_096,Bengaluru,Karnataka,Personal Care,Skincare Kit,2,1599,1086.55,0,Web,Net Banking,Delivered
+ORD-1205,2025-07-12,CUST-0026,Customer_026,Hyderabad,Telangana,Electronics,Bluetooth Speaker,3,2499,1747.41,5,mobile app,COD,Cancelled
+ORD-1482,2025-05-19,CUST-0108,Customer_108,  bengaluru  ,Karnataka,Home & Kitchen,Desk Lamp,1,899,631.7,10,mobile app,UPI,Delivered
+ORD-1138,2025-09-08,CUST-0070,Customer_070,Mumbai,Maharashtra,Personal Care,Electric Trimmer,1,1399,993.28,15,Marketplace,Credit Card,Cancelled
+ORD-1350,2025-07-05,CUST-0034,Customer_034,Bengaluru,Karnataka,Electronics,Mechanical Keyboard,1,3299,1879.41,15,mobile app,UPI,Cancelled
+ORD-1307,2025-08-08,CUST-0100,Customer_100,  bengaluru  ,Karnataka,Personal Care,Skincare Kit,2,1599,949.02,15,mobile app,Credit Card,Returned
+ORD-1139,2025-04-24,CUST-0019,Customer_019,  mumbai  ,Maharashtra,Apparel,Running Shoes,1,2799,1612.86,20,Marketplace,Debit Card,Delivered
+ORD-1096,2025-08-10,CUST-0104,Customer_104,Bengaluru,Karnataka,Personal Care,Hair Dryer,2,1099,686.58,0,Marketplace,COD,Delivered
+ORD-1248,2025-03-04,CUST-0063,Customer_063,Chennai,Tamil Nadu,Apparel,Denim Jacket,3,2199,1353.7,0,mobile app,UPI,Returned
+ORD-1053,2025-12-06,CUST-0017,Customer_017,Hyderabad,Telangana,Personal Care,Electric Trimmer,1,1399,876.95,0,Mobile App,Net Banking,Delivered
+ORD-1129,2025-06-16,CUST-0057,Customer_057,Kolkata,West Bengal,Electronics,Bluetooth Speaker,1,2499,1620.49,15,Marketplace,Debit Card,Delivered
+ORD-1215,2025-07-18,CUST-0049,Customer_049,Bengaluru,Karnataka,Home & Kitchen,Desk Lamp,3,899,549.24,20,mobile app,Credit Card,Cancelled
+ORD-1022,2025-07-09,CUST-0070,Customer_070,Mumbai,Maharashtra,Apparel,Running Shoes,1,2799,1689.6,0,Mobile App,Credit Card,Delivered
+ORD-1115,2025-07-04,CUST-0120,Customer_120,Delhi,Delhi,Home & Kitchen,Desk Lamp,2,899,612.1,20,Web,Debit Card,Delivered
+ORD-1358,2025-04-10,CUST-0125,Customer_125,Hyderabad,Telangana,Personal Care,Electric Trimmer,1,1399,811.35,10,Marketplace,UPI,Returned
+ORD-1355,2025-09-11,CUST-0037,Customer_037,Mumbai,Maharashtra,Apparel,Backpack 30L,1,1499,1058.2,20,mobile app,Debit Card,Delivered
+ORD-1078,2025-05-21,CUST-0121,Customer_121,Chennai,Tamil Nadu,Personal Care,Electric Trimmer,2,1399,773.97,0,Mobile App,Credit Card,Returned
+ORD-1033,2025-03-29,CUST-0032,Customer_032,Pune,Maharashtra,Home & Kitchen,Water Bottle 1L,1,599,385.69,0,Web,Credit Card,Delivered
+ORD-1202,2025-08-06,CUST-0108,Customer_108,Bengaluru,Karnataka,Personal Care,Skincare Kit,3,1599,960.69,10,Marketplace,UPI,Returned
+ORD-1257,2025-12-23,CUST-0064,Customer_064,Pune,Maharashtra,Home & Kitchen,Desk Lamp,1,899,514.98,5,mobile app,COD,Delivered
+ORD-1315,2025-07-17,CUST-0086,Customer_086,Pune,Maharashtra,Personal Care,Electric Trimmer,3,1399,976.31,0,Mobile App,Net Banking,Delivered
+ORD-1343,2025-07-18,CUST-0060,Customer_060,Kolkata,West Bengal,Home & Kitchen,Electric Kettle,1,1199,786.94,10,Web,Credit Card,Returned
+ORD-1308,2025-11-10,CUST-0021,Customer_021,Hyderabad,Telangana,Electronics,Bluetooth Speaker,1,2499,1723.67,10,Web,Net Banking,Delivered
+ORD-1250,2025-08-15,CUST-0112,Customer_112,Hyderabad,Telangana,Electronics,USB-C Hub,1,1299,787.7,20,Web,UPI,Delivered
+ORD-1339,2025-03-02,CUST-0090,Customer_090,Pune,Maharashtra,Home & Kitchen,Electric Kettle,2,1199,720.28,15,Web,UPI,Delivered
+ORD-1436,2025-10-18,CUST-0026,Customer_026,Hyderabad,Telangana,Electronics,USB-C Hub,1,1299,893.64,15,mobile app,Credit Card,Returned
+ORD-1221,2025-08-29,CUST-0075,Customer_075,Bengaluru,Karnataka,Apparel,Denim Jacket,3,2199,1337.57,0,Marketplace,,Delivered
+ORD-1225,2025-09-17,CUST-0052,Customer_052,  kolkata  ,West Bengal,Personal Care,Electric Trimmer,1,1399,887.5,15,Mobile App,COD,Delivered
+ORD-1005,2025-09-08,CUST-0108,Customer_108,Bengaluru,Karnataka,Personal Care,Skincare Kit,2,1599,1046.77,0,mobile app,COD,Returned
+ORD-1060,2025-07-22,CUST-0008,Customer_008,Mumbai,Maharashtra,Home & Kitchen,Desk Lamp,1,899,518.51,5,mobile app,Debit Card,Returned
+ORD-1286,2025-08-16,CUST-0081,Customer_081,Hyderabad,Telangana,Apparel,Backpack 30L,1,1499,836.61,15,Web,Credit Card,Delivered
+ORD-1220,2025-07-11,CUST-0136,Customer_136,Kolkata,West Bengal,Electronics,Wireless Earbuds,2,1899,1117.5,0,mobile app,Debit Card,Delivered
+ORD-1008,2025-11-13,CUST-0038,Customer_038,Pune,Maharashtra,Electronics,Wireless Earbuds,2,1899,1101.23,0,Marketplace,UPI,Returned
+ORD-1133,2025-04-20,CUST-0111,Customer_111,Hyderabad,Telangana,Electronics,Wireless Earbuds,1,1899,1106.41,0,mobile app,Debit Card,Delivered
+ORD-1385,2025-04-27,CUST-0113,Customer_113,  mumbai  ,Maharashtra,Electronics,USB-C Hub,1,1299,849.7,20,Mobile App,UPI,Delivered
+ORD-1105,2025-04-29,CUST-0108,Customer_108,Bengaluru,Karnataka,Personal Care,Skincare Kit,1,1599,1090.11,15,Marketplace,UPI,Cancelled
+ORD-1142,2025-07-01,CUST-0017,Customer_017,Hyderabad,Telangana,Personal Care,Electric Trimmer,1,1399,955.59,10,mobile app,Debit Card,Delivered
+ORD-1119,2025-05-15,CUST-0016,Customer_016,Mumbai,Maharashtra,Personal Care,Hair Dryer,1,1099,748.12,0,Marketplace,Debit Card,Delivered
+ORD-1363,2025-05-25,CUST-0035,Customer_035,Delhi,Delhi,Home & Kitchen,Desk Lamp,3,899,586.82,20,Marketplace,Net Banking,Delivered
+ORD-1016,2025-08-28,CUST-0042,Customer_042,Bengaluru,Karnataka,Electronics,Wireless Earbuds,3,1899,1263.12,15,Marketplace,COD,Cancelled
+ORD-1069,2025-08-07,CUST-0027,Customer_027,Mumbai,Maharashtra,Electronics,USB-C Hub,1,1299,811.12,20,Marketplace,Net Banking,Returned
+ORD-1030,2025-07-16,CUST-0006,Customer_006,Mumbai,Maharashtra,Electronics,USB-C Hub,1,1299,812.11,20,mobile app,Credit Card,Returned
+ORD-1461,12/10/2025,CUST-0055,Customer_055,Hyderabad,Telangana,Electronics,USB-C Hub,1,1299,768.81,0,Marketplace,UPI,Delivered
+ORD-1130,2025-06-22,CUST-0087,Customer_087,Hyderabad,Telangana,Personal Care,Skincare Kit,2,1599,1004.72,10,mobile app,Credit Card,Delivered
+ORD-1395,2025-06-17,CUST-0022,Customer_022,Pune,Maharashtra,Electronics,Mechanical Keyboard,3,3299,2015.45,0,Mobile App,UPI,Delivered
+ORD-1264,2025-09-13,CUST-0085,Customer_085,Pune,Maharashtra,Electronics,Mechanical Keyboard,2,3299,1932.62,10,Mobile App,COD,Delivered
+ORD-1445,2025-05-11,CUST-0028,Customer_028,Pune,Maharashtra,Home & Kitchen,Air Fryer 4L,1,4999,3482.77,5,Web,COD,Returned
+ORD-1369,2025-07-18,CUST-0061,Customer_061,Kolkata,West Bengal,Home & Kitchen,Electric Kettle,1,1199,856.62,0,Mobile App,COD,Delivered
+ORD-1364,2025-12-09,CUST-0109,Customer_109,  delhi  ,Delhi,Electronics,Mechanical Keyboard,2,3299,2213.83,0,mobile app,COD,Returned
+ORD-1478,2025-02-26,CUST-0041,Customer_041,Kolkata,West Bengal,Electronics,Wireless Earbuds,1,1899,1243.82,0,Web,Net Banking,Delivered
+ORD-1193,2025-08-20,CUST-0045,Customer_045,Chennai,Tamil Nadu,Apparel,Backpack 30L,1,1499,824.91,20,Marketplace,Net Banking,Delivered
+ORD-1295,2025-03-29,CUST-0096,Customer_096,Bengaluru,Karnataka,Personal Care,Skincare Kit,1,1599,923.83,0,Marketplace,COD,Delivered
+ORD-1052,2025-12-23,CUST-0034,Customer_034,Bengaluru,Karnataka,Apparel,Running Shoes,1,2799,1602.17,0,mobile app,Credit Card,Returned
+ORD-1014,2025-03-28,CUST-0098,Customer_098,Delhi,Delhi,Personal Care,Electric Trimmer,2,1399,774.06,10,Web,Debit Card,Delivered
+ORD-1297,2025-04-25,CUST-0039,Customer_039,  chennai  ,Tamil Nadu,Electronics,USB-C Hub,4,1299,773.9,5,Marketplace,UPI,Delivered
+ORD-1330,2025-07-29,CUST-0042,Customer_042,Bengaluru,Karnataka,Home & Kitchen,Electric Kettle,1,1199,848.08,0,Marketplace,Credit Card,Cancelled
+ORD-1212,2025-08-19,CUST-0079,Customer_079,Pune,Maharashtra,Personal Care,Electric Trimmer,3,1399,829.38,10,Marketplace,,Cancelled
+ORD-1242,2025-06-25,CUST-0065,Customer_065,Kolkata,West Bengal,Electronics,Bluetooth Speaker,1,2499,1388.17,15,Marketplace,UPI,Returned
+ORD-1441,02/08/2025,CUST-0074,Customer_074,Bengaluru,Karnataka,Home & Kitchen,Air Fryer 4L,2,4999,3094.37,0,Web,Credit Card,Delivered
+ORD-1394,2025-09-06,CUST-0039,Customer_039,Chennai,Tamil Nadu,Electronics,Mechanical Keyboard,4,3299,2370.39,0,Web,COD,Returned
+ORD-1083,2025-04-09,CUST-0052,Customer_052,Kolkata,West Bengal,Home & Kitchen,Electric Kettle,1,1199,764.5,5,Marketplace,Debit Card,Delivered
+ORD-1439,2025-09-10,CUST-0117,Customer_117,Mumbai,Maharashtra,Home & Kitchen,Electric Kettle,2,1199,835.3,15,Marketplace,Credit Card,Cancelled
+ORD-1464,2025-05-05,CUST-0054,Customer_054,Mumbai,Maharashtra,Personal Care,Electric Trimmer,1,1399,806.11,20,mobile app,COD,Delivered
+ORD-1037,2025-11-08,CUST-0033,Customer_033,Mumbai,Maharashtra,Apparel,Cotton T-Shirt,3,499,282.91,10,Marketplace,UPI,Cancelled
+ORD-1082,2025-03-29,CUST-0086,Customer_086,Pune,Maharashtra,Electronics,Bluetooth Speaker,1,2499,1448.83,20,Marketplace,COD,Cancelled
+ORD-1026,2025-07-15,CUST-0110,Customer_110,Chennai,Tamil Nadu,Electronics,Wireless Earbuds,3,1899,1246.39,0,mobile app,UPI,Delivered
+ORD-1100,2025-08-27,CUST-0104,Customer_104,Bengaluru,Karnataka,Electronics,Mechanical Keyboard,1,3299,1923.62,15,mobile app,UPI,Delivered
+ORD-1328,2025-09-03,CUST-0106,Customer_106,Mumbai,Maharashtra,Personal Care,Skincare Kit,3,1599,1133.14,20,mobile app,Credit Card,Delivered
+ORD-1362,2025-09-11,CUST-0049,Customer_049,  bengaluru  ,Karnataka,Personal Care,Electric Trimmer,2,1399,838.06,0,Mobile App,Credit Card,Delivered
+ORD-1183,2025-07-30,CUST-0116,Customer_116,Delhi,Delhi,Home & Kitchen,Electric Kettle,1,1199,684.21,0,Web,Credit Card,Delivered
+ORD-1007,2025-05-09,CUST-0080,Customer_080,Delhi,Delhi,Home & Kitchen,Water Bottle 1L,1,599,429.64,0,Web,COD,Delivered
+ORD-1304,2025-08-22,CUST-0048,Customer_048,Chennai,Tamil Nadu,Apparel,Backpack 30L,-2,1499,1045.56,5,Mobile App,UPI,Returned
+ORD-1327,2025-11-13,CUST-0038,Customer_038,Pune,Maharashtra,Home & Kitchen,Air Fryer 4L,1,4999,3555.6,,Web,Credit Card,Delivered
+ORD-1388,2025-07-02,CUST-0054,Customer_054,Mumbai,Maharashtra,Electronics,USB-C Hub,1,1299,865.77,0,Marketplace,COD,Delivered
+ORD-1410,2025-10-30,CUST-0093,Customer_093,Chennai,Tamil Nadu,Home & Kitchen,Desk Lamp,1,899,496.31,5,mobile app,Debit Card,Delivered
+ORD-1209,2025-06-13,CUST-0064,Customer_064,Pune,Maharashtra,Personal Care,Hair Dryer,3,1099,641.65,20,mobile app,COD,Returned
+ORD-1158,2025-06-12,CUST-0061,Customer_061,Kolkata,West Bengal,Apparel,Denim Jacket,1,2199,1502.85,0,Mobile App,UPI,Returned
+ORD-1370,2025-02-20,CUST-0089,Customer_089,Kolkata,West Bengal,Apparel,Cotton T-Shirt,1,499,308.28,10,mobile app,COD,Cancelled
+ORD-1314,2025-05-25,CUST-0056,Customer_056,Hyderabad,Telangana,Apparel,Denim Jacket,1,2199,1472.2,20,Web,Net Banking,Cancelled
+ORD-1131,2025-09-09,CUST-0016,Customer_016,Mumbai,Maharashtra,Electronics,Wireless Earbuds,3,1899,1060.11,20,Web,,Delivered
+ORD-1405,2025-08-07,CUST-0047,Customer_047,Mumbai,Maharashtra,Home & Kitchen,Water Bottle 1L,1,599,430.65,0,Mobile App,COD,Delivered
+ORD-1393,2025-06-06,CUST-0059,Customer_059,Hyderabad,Telangana,Personal Care,Skincare Kit,1,1599,1040.26,0,Marketplace,Debit Card,Delivered
+ORD-1147,2025-02-22,CUST-0022,Customer_022,Pune,Maharashtra,Home & Kitchen,Air Fryer 4L,1,4999,2787.09,15,Marketplace,Debit Card,Delivered
+ORD-1087,2025-09-13,CUST-0041,Customer_041,Kolkata,West Bengal,Electronics,USB-C Hub,2,1299,886.99,20,Web,Credit Card,Delivered
+ORD-1435,2025-05-04,CUST-0084,Customer_084,Bengaluru,Karnataka,Personal Care,Skincare Kit,3,1599,1019.38,15,Marketplace,Debit Card,Delivered
+ORD-1059,2025-03-06,CUST-0069,Customer_069,Hyderabad,Telangana,Home & Kitchen,Air Fryer 4L,2,4999,3532.6,5,mobile app,UPI,Delivered
+ORD-1047,2025-06-10,CUST-0028,Customer_028,Pune,Maharashtra,Personal Care,Hair Dryer,2,1099,665.73,15,Mobile App,UPI,Cancelled
+ORD-1132,2025-02-24,CUST-0096,Customer_096,Bengaluru,Karnataka,Personal Care,Skincare Kit,1,1599,1024.12,0,Marketplace,,Delivered
+ORD-1196,2025-07-13,CUST-0097,Customer_097,Mumbai,Maharashtra,Personal Care,Hair Dryer,2,1099,726.07,15,Mobile App,Credit Card,Delivered
+ORD-1163,2025-08-06,CUST-0001,Customer_001,Hyderabad,Telangana,Home & Kitchen,Water Bottle 1L,3,599,345.64,5,mobile app,UPI,Cancelled
+ORD-1391,2025-09-05,CUST-0014,Customer_014,Chennai,Tamil Nadu,Home & Kitchen,Water Bottle 1L,3,599,347.58,10,mobile app,Credit Card,Delivered
+ORD-1312,2025-07-16,CUST-0116,Customer_116,Delhi,Delhi,Personal Care,Hair Dryer,2,1099,715.76,5,Mobile App,,Delivered
+ORD-1213,2025-07-02,CUST-0096,Customer_096,Bengaluru,Karnataka,Apparel,Backpack 30L,2,1499,840.72,10,mobile app,Debit Card,Delivered
+ORD-1336,2025-06-25,CUST-0131,Customer_131,Mumbai,Maharashtra,Personal Care,Skincare Kit,1,1599,1127.43,0,Mobile App,Credit Card,Delivered
+ORD-1224,2025-08-18,CUST-0070,Customer_070,Mumbai,Maharashtra,Home & Kitchen,Desk Lamp,2,899,572.64,0,Web,Debit Card,Delivered
+ORD-1175,2025-03-30,CUST-0099,Customer_099,Mumbai,Maharashtra,Home & Kitchen,Electric Kettle,1,1199,810.42,20,Marketplace,Credit Card,Delivered
+ORD-1012,2025-08-06,CUST-0108,Customer_108,Bengaluru,Karnataka,Home & Kitchen,Desk Lamp,1,899,568.67,10,Marketplace,Debit Card,Cancelled
+ORD-1252,2025-07-03,CUST-0019,Customer_019,Mumbai,Maharashtra,Electronics,Bluetooth Speaker,2,2499,1632.14,5,mobile app,COD,Delivered
+ORD-1317,2025-05-27,CUST-0022,Customer_022,Pune,Maharashtra,Electronics,Mechanical Keyboard,1,3299,2095.89,10,Mobile App,Credit Card,Delivered
+ORD-1206,2025-03-11,CUST-0103,Customer_103,Pune,Maharashtra,Personal Care,Electric Trimmer,2,1399,946.81,0,mobile app,Debit Card,Delivered
+ORD-1165,2025-08-19,CUST-0031,Customer_031,Bengaluru,Karnataka,Home & Kitchen,Desk Lamp,1,899,508.1,10,Web,UPI,Delivered
+ORD-1463,2025-07-08,CUST-0034,Customer_034,Bengaluru,Karnataka,Electronics,Bluetooth Speaker,1,2499,1690.44,0,Marketplace,UPI,Delivered
+ORD-1306,2025-12-15,CUST-0040,Customer_040,  mumbai  ,Maharashtra,Apparel,Backpack 30L,1,1499,852.6,5,Web,UPI,Delivered
+ORD-1228,2025-06-11,CUST-0088,Customer_088,Kolkata,West Bengal,Electronics,Mechanical Keyboard,1,3299,1966.9,10,Marketplace,COD,Delivered
+ORD-1126,2025-06-15,CUST-0095,Customer_095,Delhi,Delhi,Home & Kitchen,Electric Kettle,1,1199,782.76,20,Web,UPI,Delivered
+ORD-1106,2025-07-07,CUST-0081,Customer_081,Hyderabad,Telangana,Personal Care,Skincare Kit,1,1599,1063.17,5,mobile app,Net Banking,Delivered
+ORD-1141,2025-08-18,CUST-0075,Customer_075,Bengaluru,Karnataka,Personal Care,Hair Dryer,2,1099,773.57,15,Mobile App,Net Banking,Returned
+ORD-1303,2025-09-21,CUST-0082,Customer_082,Kolkata,West Bengal,Personal Care,Skincare Kit,1,1599,982.14,20,Mobile App,Debit Card,Delivered
+ORD-1093,2025-10-29,CUST-0034,Customer_034,Bengaluru,Karnataka,Electronics,Wireless Earbuds,1,1899,1097.61,5,mobile app,Credit Card,Delivered
+ORD-1273,2025-04-17,CUST-0014,Customer_014,Chennai,Tamil Nadu,Personal Care,Skincare Kit,1,1599,1103.24,0,Marketplace,Net Banking,Delivered
+ORD-1376,2025-03-13,CUST-0113,Customer_113,Mumbai,Maharashtra,Personal Care,Hair Dryer,2,1099,725.05,0,Web,Credit Card,Returned
+ORD-1010,2025-08-27,CUST-0062,Customer_062,Pune,Maharashtra,Personal Care,Hair Dryer,2,1099,655.21,0,mobile app,Net Banking,Delivered
+ORD-1258,2025-08-06,CUST-0021,Customer_021,Hyderabad,Telangana,Home & Kitchen,Water Bottle 1L,1,599,337.24,20,Web,UPI,Returned
+ORD-1337,2025-06-17,CUST-0115,Customer_115,Chennai,Tamil Nadu,Home & Kitchen,Electric Kettle,3,1199,660.17,0,mobile app,UPI,Delivered
+ORD-1097,2025-08-16,CUST-0089,Customer_089,Kolkata,West Bengal,Home & Kitchen,Air Fryer 4L,1,4999,3020.64,0,Marketplace,UPI,Delivered
+ORD-1371,2025-05-31,CUST-0068,Customer_068,Pune,Maharashtra,Personal Care,Hair Dryer,1,1099,675.82,10,mobile app,Net Banking,Cancelled
+ORD-1292,2025-05-02,CUST-0033,Customer_033,Mumbai,Maharashtra,Home & Kitchen,Electric Kettle,1,1199,834.82,5,mobile app,COD,Delivered
+ORD-1028,2025-08-26,CUST-0051,Customer_051,Hyderabad,Telangana,Electronics,USB-C Hub,2,1299,896.99,5,Web,UPI,Delivered
+ORD-1296,2025-07-06,CUST-0070,Customer_070,Mumbai,Maharashtra,Apparel,Denim Jacket,1,2199,1277.64,0,mobile app,UPI,Cancelled
+ORD-1278,2025-08-28,CUST-0087,Customer_087,Hyderabad,Telangana,Personal Care,Skincare Kit,1,1599,1113.77,15,Marketplace,UPI,Delivered
+ORD-1440,2025-08-05,CUST-0112,Customer_112,Hyderabad,Telangana,Electronics,USB-C Hub,1,1299,767.53,0,mobile app,COD,Delivered
+ORD-1044,2025-08-16,CUST-0036,Customer_036,Bengaluru,Karnataka,Electronics,Wireless Earbuds,1,1899,1055.22,10,mobile app,Credit Card,Delivered
+ORD-1470,2025-12-08,CUST-0044,Customer_044,Mumbai,Maharashtra,Personal Care,Skincare Kit,1,1599,1141.98,20,Marketplace,Debit Card,Returned
+ORD-1480,2025-05-19,CUST-0043,Customer_043,Mumbai,Maharashtra,Home & Kitchen,Air Fryer 4L,1,4999,3351.27,5,Marketplace,UPI,Delivered
+ORD-1288,2025-12-10,CUST-0131,Customer_131,Mumbai,Maharashtra,Personal Care,Hair Dryer,1,1099,691.09,5,Mobile App,Credit Card,Cancelled
+ORD-1456,2025-12-31,CUST-0091,Customer_091,Kolkata,West Bengal,Electronics,Wireless Earbuds,1,1899,1167.43,15,Marketplace,Debit Card,Delivered
+ORD-1374,2025-06-06,CUST-0056,Customer_056,Hyderabad,Telangana,Electronics,Wireless Earbuds,3,1899,1165.82,0,Mobile App,UPI,Cancelled
+ORD-1013,2025-06-11,CUST-0137,Customer_137,Delhi,Delhi,Personal Care,Skincare Kit,1,1599,902.27,0,Marketplace,Credit Card,Delivered
+ORD-1085,2025-03-15,CUST-0109,Customer_109,Delhi,Delhi,Personal Care,Skincare Kit,4,1599,1027.73,0,mobile app,UPI,Delivered
+ORD-1332,2025-07-14,CUST-0138,Customer_138,Kolkata,West Bengal,Electronics,Wireless Earbuds,1,1899,1327.82,0,Mobile App,Net Banking,Returned
+ORD-1143,2025-06-21,CUST-0002,Customer_002,Bengaluru,Karnataka,Apparel,Denim Jacket,2,2199,1374.02,5,Marketplace,Net Banking,Delivered
+ORD-1227,2025-09-17,CUST-0093,Customer_093,Chennai,Tamil Nadu,Personal Care,Skincare Kit,1,1599,882.08,0,Mobile App,Credit Card,Delivered
+ORD-1024,2025-03-27,CUST-0126,Customer_126,Delhi,Delhi,Electronics,Bluetooth Speaker,1,2499,1519.19,10,Web,Debit Card,Delivered
+ORD-1277,2025-08-28,CUST-0045,Customer_045,Chennai,Tamil Nadu,Electronics,Wireless Earbuds,1,1899,1350.18,5,mobile app,Net Banking,Returned
+ORD-1473,2025-08-02,CUST-0116,Customer_116,Delhi,Delhi,Home & Kitchen,Water Bottle 1L,1,599,334.64,10,Web,UPI,Cancelled
+ORD-1412,2025-02-22,CUST-0086,Customer_086,Pune,Maharashtra,Personal Care,Hair Dryer,1,1099,775.29,20,Marketplace,Credit Card,Returned
+ORD-1460,2025-07-07,CUST-0125,Customer_125,Hyderabad,Telangana,Personal Care,Hair Dryer,2,1099,627.55,0,Web,Credit Card,Delivered
+ORD-1199,11/04/2025,CUST-0093,Customer_093,Chennai,Tamil Nadu,Personal Care,Hair Dryer,1,1099,721.24,20,Marketplace,Credit Card,Delivered
+ORD-1446,2025-06-29,CUST-0072,Customer_072,Hyderabad,Telangana,Apparel,Denim Jacket,2,2199,1217.33,5,Web,UPI,Cancelled
+ORD-1325,2025-07-09,CUST-0072,Customer_072,Hyderabad,Telangana,Home & Kitchen,Air Fryer 4L,3,4999,2866.1,20,Marketplace,Net Banking,Cancelled
+ORD-1320,2025-12-29,CUST-0038,Customer_038,Pune,Maharashtra,Apparel,Cotton T-Shirt,1,499,300.33,0,Marketplace,UPI,Delivered
+ORD-1046,2025-08-22,CUST-0102,Customer_102,Mumbai,Maharashtra,Apparel,Cotton T-Shirt,2,499,296.88,0,Web,COD,Delivered
+ORD-1167,2025-07-11,CUST-0099,Customer_099,Mumbai,Maharashtra,Personal Care,Electric Trimmer,2,1399,835.32,0,Web,Credit Card,Returned
+ORD-1077,2025-08-15,CUST-0014,Customer_014,Chennai,Tamil Nadu,Apparel,Running Shoes,1,2799,1717.84,0,Web,Debit Card,Delivered
+ORD-1479,2025-04-06,CUST-0069,Customer_069,Hyderabad,Telangana,Electronics,Wireless Earbuds,3,1899,1302.39,10,Web,UPI,Returned
+ORD-1231,2025-07-26,CUST-0087,Customer_087,Hyderabad,Telangana,Electronics,Mechanical Keyboard,2,3299,2084.73,,Marketplace,Credit Card,Returned
+ORD-1236,2025-02-07,CUST-0105,Customer_105,Mumbai,Maharashtra,Apparel,Running Shoes,1,2799,1642.03,10,Mobile App,Debit Card,Delivered
+ORD-1408,2025-08-29,CUST-0036,Customer_036,Bengaluru,Karnataka,Electronics,Bluetooth Speaker,1,2499,1731.68,15,Marketplace,Debit Card,Delivered
+ORD-1471,2025-03-10,CUST-0078,Customer_078,Hyderabad,Telangana,Home & Kitchen,Water Bottle 1L,1,599,412.54,0,Mobile App,UPI,Delivered
+ORD-1071,2025-07-07,CUST-0037,Customer_037,Mumbai,Maharashtra,Apparel,Denim Jacket,1,2199,1560.1,20,mobile app,Net Banking,Delivered
+ORD-1068,2025-05-21,CUST-0074,Customer_074,Bengaluru,Karnataka,Electronics,Mechanical Keyboard,1,3299,2349.61,15,Web,COD,Returned
+ORD-1311,2025-08-24,CUST-0081,Customer_081,Hyderabad,Telangana,Apparel,Backpack 30L,1,1499,934.18,20,mobile app,Net Banking,Delivered
+ORD-1424,2025-05-14,CUST-0028,Customer_028,Pune,Maharashtra,Apparel,Denim Jacket,1,2199,1294.52,15,Web,Debit Card,Delivered
+ORD-1448,2025-08-04,CUST-0113,Customer_113,Mumbai,Maharashtra,Apparel,Denim Jacket,2,2199,1533.35,5,Marketplace,COD,Cancelled
+ORD-1173,2025-09-02,CUST-0069,Customer_069,Hyderabad,Telangana,Electronics,Wireless Earbuds,1,1899,1132.25,10,Web,Debit Card,Cancelled
+ORD-1232,2025-11-19,CUST-0121,Customer_121,Chennai,Tamil Nadu,Home & Kitchen,Electric Kettle,2,1199,708.55,5,mobile app,UPI,Returned
+ORD-1468,2025-07-04,CUST-0091,Customer_091,Kolkata,West Bengal,Electronics,Wireless Earbuds,1,1899,1193.88,20,Mobile App,COD,Delivered
+ORD-1159,2025-09-28,CUST-0075,Customer_075,Bengaluru,Karnataka,Apparel,Cotton T-Shirt,1,499,352.39,10,mobile app,Credit Card,Cancelled
+ORD-1452,2025-03-08,CUST-0058,Customer_058,Hyderabad,Telangana,Electronics,USB-C Hub,3,1299,758.23,10,Mobile App,UPI,Delivered
+ORD-1247,01/11/2025,CUST-0055,Customer_055,Hyderabad,Telangana,Apparel,Backpack 30L,1,1499,1066.62,0,Marketplace,Net Banking,Cancelled
+ORD-1455,2025-05-18,CUST-0121,Customer_121,Chennai,Tamil Nadu,Apparel,Denim Jacket,2,2199,1352.81,20,Marketplace,Net Banking,Delivered
+ORD-1023,2025-08-03,CUST-0026,Customer_026,Hyderabad,Telangana,Apparel,Running Shoes,1,2799,1546.18,5,Mobile App,Debit Card,Delivered
+ORD-1035,2025-06-17,CUST-0107,Customer_107,Chennai,Tamil Nadu,Apparel,Cotton T-Shirt,1,499,345.49,5,Marketplace,Credit Card,Delivered
+ORD-1179,2025-06-22,CUST-0072,Customer_072,Hyderabad,Telangana,Electronics,USB-C Hub,3,1299,805.67,15,mobile app,COD,Cancelled
+ORD-1281,2025-02-24,CUST-0031,Customer_031,Bengaluru,Karnataka,Personal Care,Skincare Kit,1,1599,1139.86,15,Marketplace,Debit Card,Returned
+ORD-1063,2025-10-02,CUST-0034,Customer_034,Bengaluru,Karnataka,Home & Kitchen,Air Fryer 4L,1,4999,2785.4,20,Web,COD,Delivered
+ORD-1002,2025-05-25,CUST-0103,Customer_103,Pune,Maharashtra,Apparel,Cotton T-Shirt,4,499,304.24,5,Marketplace,Net Banking,Delivered
+ORD-1404,2025-06-27,CUST-0079,Customer_079,Pune,Maharashtra,Apparel,Running Shoes,1,2799,1905.72,5,Web,Credit Card,Delivered
+ORD-1094,2025-03-30,CUST-0071,Customer_071,Hyderabad,Telangana,Apparel,Cotton T-Shirt,1,499,324.65,0,Mobile App,Credit Card,Cancelled
+ORD-1111,30/08/2025,CUST-0045,Customer_045,Chennai,Tamil Nadu,Home & Kitchen,Electric Kettle,4,1199,820.06,10,Mobile App,Debit Card,Delivered
+ORD-1457,2025-09-10,CUST-0087,Customer_087,Hyderabad,Telangana,Personal Care,Hair Dryer,1,1099,703.55,20,Mobile App,Debit Card,Delivered
+ORD-1453,2025-01-22,CUST-0031,Customer_031,Bengaluru,Karnataka,Personal Care,Electric Trimmer,2,1399,797.64,10,Mobile App,Credit Card,Delivered
+ORD-1483,2025-08-05,CUST-0081,Customer_081,Hyderabad,Telangana,Home & Kitchen,Desk Lamp,1,899,595.34,0,Mobile App,Net Banking,Delivered
+ORD-1216,2025-12-15,CUST-0047,Customer_047,Mumbai,Maharashtra,Apparel,Cotton T-Shirt,1,499,337.58,0,mobile app,COD,Delivered
+ORD-1416,2025-06-13,CUST-0014,Customer_014,Chennai,Tamil Nadu,Apparel,Denim Jacket,2,2199,1227.66,5,mobile app,Net Banking,Cancelled
+ORD-1073,2025-11-11,CUST-0130,Customer_130,Bengaluru,Karnataka,Electronics,Bluetooth Speaker,3,2499,1430.12,15,Marketplace,Credit Card,Delivered
+ORD-1400,2025-09-12,CUST-0089,Customer_089,Kolkata,West Bengal,Personal Care,Skincare Kit,1,1599,1007.25,0,mobile app,COD,Returned
+ORD-1015,2025-03-28,CUST-0052,Customer_052,Kolkata,West Bengal,Home & Kitchen,Water Bottle 1L,1,599,341.1,20,Mobile App,COD,Cancelled
+ORD-1277,2025-08-28,CUST-0045,Customer_045,Chennai,Tamil Nadu,Electronics,Wireless Earbuds,1,1899,1350.18,5,mobile app,Net Banking,Returned
+ORD-1151,2025-07-07,CUST-0048,Customer_048,Chennai,Tamil Nadu,Personal Care,Electric Trimmer,1,1399,979.48,15,Marketplace,Net Banking,Delivered
+ORD-1408,2025-08-29,CUST-0036,Customer_036,Bengaluru,Karnataka,Electronics,Bluetooth Speaker,1,2499,1731.68,15,Marketplace,Debit Card,Delivered
+ORD-1192,2025-07-09,CUST-0078,Customer_078,Hyderabad,Telangana,Home & Kitchen,Water Bottle 1L,2,599,410.08,10,Marketplace,Debit Card,Delivered
+ORD-1157,2025-09-30,CUST-0140,Customer_140,Kolkata,West Bengal,Electronics,Mechanical Keyboard,1,3299,1871.89,10,Mobile App,Debit Card,Delivered
+ORD-1267,2025-12-18,CUST-0130,Customer_130,Bengaluru,Karnataka,Personal Care,Hair Dryer,2,1099,693.36,0,Web,Net Banking,Returned
+ORD-1380,07/07/2025,CUST-0049,Customer_049,  bengaluru  ,Karnataka,Personal Care,Hair Dryer,2,1099,695.34,5,Marketplace,Credit Card,Delivered
+ORD-1079,2025-04-03,CUST-0032,Customer_032,Pune,Maharashtra,Home & Kitchen,Desk Lamp,2,899,564.31,15,Web,COD,Returned
+ORD-1268,2025-09-07,CUST-0001,Customer_001,Hyderabad,Telangana,Personal Care,Skincare Kit,1,1599,1069.09,0,Marketplace,Credit Card,Delivered
+ORD-1021,2025-06-19,CUST-0024,Customer_024,Chennai,Tamil Nadu,Home & Kitchen,Desk Lamp,2,899,595.92,5,mobile app,COD,Returned
+ORD-1149,2025-07-07,CUST-0037,Customer_037,Mumbai,Maharashtra,Apparel,Backpack 30L,1,1499,957.25,0,mobile app,COD,Delivered
+ORD-1293,2025-04-01,CUST-0139,Customer_139,Pune,Maharashtra,Personal Care,Skincare Kit,2,1599,997.69,15,mobile app,Debit Card,Delivered
+ORD-1381,29/07/2025,CUST-0139,Customer_139,Pune,Maharashtra,Apparel,Denim Jacket,1,2199,1570.78,10,Web,UPI,Delivered
+ORD-1062,2025-04-24,CUST-0079,Customer_079,Pune,Maharashtra,Home & Kitchen,Desk Lamp,4,899,495.62,0,mobile app,Credit Card,Delivered
+ORD-1082,2025-03-29,CUST-0086,Customer_086,Pune,Maharashtra,Electronics,Bluetooth Speaker,1,2499,1448.83,20,Marketplace,COD,Cancelled
+ORD-1210,20/05/2025,CUST-0115,Customer_115,Chennai,Tamil Nadu,Personal Care,Skincare Kit,1,1599,923.9,5,mobile app,UPI,Delivered
+ORD-1309,2025-05-23,CUST-0133,Customer_133,Kolkata,West Bengal,Electronics,USB-C Hub,1,1299,757.1,0,Mobile App,Net Banking,Cancelled
+ORD-1390,2025-08-10,CUST-0084,Customer_084,Bengaluru,Karnataka,Home & Kitchen,Air Fryer 4L,1,4999,3026.61,0,Web,Credit Card,Cancelled
+ORD-1420,2025-06-10,CUST-0088,Customer_088,Kolkata,West Bengal,Apparel,Cotton T-Shirt,2,499,293.31,0,Mobile App,Credit Card,Delivered
+ORD-1415,2025-09-13,CUST-0112,Customer_112,Hyderabad,Telangana,Apparel,Denim Jacket,4,2199,1348.96,0,Web,Debit Card,Delivered
+ORD-1081,2025-09-04,CUST-0100,Customer_100,Bengaluru,Karnataka,Personal Care,Hair Dryer,2,1099,651.84,5,Web,Debit Card,Delivered
+ORD-1383,2025-06-14,CUST-0013,Customer_013,Hyderabad,Telangana,Electronics,Mechanical Keyboard,2,3299,1850.32,15,Web,UPI,Delivered
+ORD-1017,2025-11-28,CUST-0078,Customer_078,Hyderabad,Telangana,Electronics,Wireless Earbuds,1,1899,1258.01,10,Web,Net Banking,Cancelled
+ORD-1243,21/07/2025,CUST-0061,Customer_061,Kolkata,West Bengal,Apparel,Cotton T-Shirt,3,499,309.79,10,mobile app,Net Banking,Delivered
+ORD-1234,2025-10-12,CUST-0078,Customer_078,Hyderabad,Telangana,Home & Kitchen,Desk Lamp,4,899,620.58,5,Mobile App,COD,Delivered
+ORD-1109,2025-04-05,CUST-0036,Customer_036,Bengaluru,Karnataka,Home & Kitchen,Water Bottle 1L,-1,599,352.43,15,Mobile App,UPI,Delivered
+ORD-1356,2025-07-24,CUST-0073,Customer_073,Kolkata,West Bengal,Apparel,Running Shoes,1,2799,1928.47,10,Web,Debit Card,Returned
+ORD-1061,2025-08-02,CUST-0021,Customer_021,Hyderabad,Telangana,Personal Care,Skincare Kit,1,1599,999.61,15,mobile app,Credit Card,Returned
+ORD-1271,2025-09-30,CUST-0094,Customer_094,Chennai,Tamil Nadu,Apparel,Denim Jacket,2,2199,1415.84,10,Marketplace,Credit Card,Delivered
+ORD-1263,2025-07-13,CUST-0125,Customer_125,Hyderabad,Telangana,Electronics,USB-C Hub,1,1299,731.47,0,mobile app,Credit Card,Delivered
+ORD-1361,2025-01-25,CUST-0014,Customer_014,Chennai,Tamil Nadu,Apparel,Cotton T-Shirt,3,499,294.41,0,Marketplace,Debit Card,Cancelled
+ORD-1175,2025-03-30,CUST-0099,Customer_099,Mumbai,Maharashtra,Home & Kitchen,Electric Kettle,1,1199,810.42,20,Marketplace,Credit Card,Delivered
+ORD-1235,2025-07-19,CUST-0030,Customer_030,Chennai,Tamil Nadu,Home & Kitchen,Electric Kettle,1,1199,856.03,20,mobile app,Net Banking,Returned
+ORD-1462,2025-07-26,CUST-0028,Customer_028,Pune,Maharashtra,Home & Kitchen,Electric Kettle,1,1199,793.88,20,Marketplace,Debit Card,Returned
+ORD-1249,2025-08-20,CUST-0050,Customer_050,Mumbai,Maharashtra,Electronics,Wireless Earbuds,1,1899,1216.58,15,Web,Credit Card,Cancelled
+ORD-1066,2025-07-29,CUST-0038,Customer_038,Pune,Maharashtra,Electronics,USB-C Hub,1,1299,847.48,0,Web,Credit Card,Cancelled
+ORD-1012,2025-08-06,CUST-0108,Customer_108,Bengaluru,Karnataka,Home & Kitchen,Desk Lamp,1,899,568.67,10,Marketplace,Debit Card,Cancelled
+ORD-1074,2025-09-07,CUST-0012,Customer_012,Bengaluru,Karnataka,Apparel,Running Shoes,4,2799,1675.03,15,Marketplace,Credit Card,Returned
+ORD-1084,2025-05-21,CUST-0085,Customer_085,Pune,Maharashtra,Electronics,Bluetooth Speaker,1,2499,1690.23,10,Marketplace,Debit Card,Delivered
+ORD-1214,2025-07-02,CUST-0062,Customer_062,Pune,Maharashtra,Personal Care,Skincare Kit,1,1599,1075.52,0,Marketplace,Debit Card,Delivered
+ORD-1326,2025-11-19,CUST-0080,Customer_080,Delhi,Delhi,Apparel,Denim Jacket,1,2199,1453.36,0,Mobile App,Credit Card,Delivered
+ORD-1251,2025-04-20,CUST-0105,Customer_105,Mumbai,Maharashtra,Personal Care,Skincare Kit,1,1599,884.04,5,Web,Net Banking,Delivered
+ORD-1353,2025-10-27,CUST-0008,Customer_008,Mumbai,Maharashtra,Electronics,Wireless Earbuds,1,1899,1182.13,0,Mobile App,Net Banking,Returned
+ORD-1226,2025-04-28,CUST-0127,Customer_127,Delhi,Delhi,Electronics,Wireless Earbuds,2,1899,1336.54,0,Mobile App,COD,Delivered
+ORD-1015,2025-03-28,CUST-0052,Customer_052,Kolkata,West Bengal,Home & Kitchen,Water Bottle 1L,1,599,341.1,20,Mobile App,COD,Cancelled
+ORD-1326,2025-11-19,CUST-0080,Customer_080,Delhi,Delhi,Apparel,Denim Jacket,1,2199,1453.36,0,Mobile App,Credit Card,Delivered
+ORD-1256,2025-08-26,CUST-0026,Customer_026,Hyderabad,Telangana,Electronics,USB-C Hub,-1,1299,786.96,10,mobile app,Net Banking,Delivered
+ORD-1300,2025-10-11,CUST-0054,Customer_054,Mumbai,Maharashtra,Personal Care,Skincare Kit,4,1599,922.57,5,Web,Net Banking,Returned
+ORD-1136,2025-06-13,CUST-0046,Customer_046,Delhi,Delhi,Electronics,USB-C Hub,1,1299,895.73,20,Web,Debit Card,Delivered
+ORD-1203,2025-05-19,CUST-0115,Customer_115,Chennai,Tamil Nadu,Home & Kitchen,Water Bottle 1L,2,599,333.8,0,Web,COD,Delivered
+ORD-1438,2025-11-02,CUST-0018,Customer_018,Mumbai,Maharashtra,Personal Care,Electric Trimmer,1,1399,924.41,0,mobile app,Net Banking,Delivered
+ORD-1266,2025-11-18,CUST-0106,Customer_106,Mumbai,Maharashtra,Home & Kitchen,Water Bottle 1L,2,599,356.39,15,mobile app,COD,Returned
+ORD-1287,2025-09-21,CUST-0067,Customer_067,Delhi,Delhi,Apparel,Backpack 30L,1,1499,855.34,10,Mobile App,Net Banking,Returned
+ORD-1302,2025-08-25,CUST-0096,Customer_096,Bengaluru,Karnataka,Electronics,USB-C Hub,1,1299,865.93,0,mobile app,UPI,Delivered
+ORD-1207,2025-08-12,CUST-0026,Customer_026,Hyderabad,Telangana,Home & Kitchen,Air Fryer 4L,4,4999,3407.24,10,mobile app,Debit Card,Cancelled
+ORD-1270,2025-02-10,CUST-0134,Customer_134,Chennai,Tamil Nadu,Electronics,Mechanical Keyboard,2,3299,2265.52,20,Marketplace,Debit Card,Delivered
+ORD-1347,2025-06-14,CUST-0072,Customer_072,Hyderabad,Telangana,Apparel,Denim Jacket,2,2199,1422.9,0,Marketplace,Credit Card,Returned
+ORD-1190,2025-11-15,CUST-0127,Customer_127,Delhi,Delhi,Apparel,Running Shoes,1,2799,1566.18,0,Mobile App,UPI,Returned
+ORD-1040,2025-05-30,CUST-0096,Customer_096,Bengaluru,Karnataka,Home & Kitchen,Water Bottle 1L,1,599,398.88,15,Mobile App,Credit Card,Delivered
+ORD-1229,2025-02-08,CUST-0041,Customer_041,Kolkata,West Bengal,Personal Care,Skincare Kit,1,1599,1063.86,15,Mobile App,Net Banking,Delivered
+ORD-1110,2025-04-27,CUST-0041,Customer_041,Kolkata,West Bengal,Personal Care,Electric Trimmer,2,1399,845.83,5,Web,UPI,Cancelled
+ORD-1244,2025-08-12,CUST-0058,Customer_058,Hyderabad,Telangana,Apparel,Running Shoes,2,2799,1679.43,0,Mobile App,UPI,Delivered
+ORD-1067,12/08/2025,CUST-0083,Customer_083,Bengaluru,Karnataka,Apparel,Running Shoes,1,2799,1749.87,10,mobile app,Debit Card,Returned
+ORD-1432,2025-08-01,CUST-0080,Customer_080,Delhi,Delhi,Personal Care,Hair Dryer,1,1099,727.77,10,Marketplace,COD,Returned
+ORD-1032,2025-04-21,CUST-0132,Customer_132,Bengaluru,Karnataka,Personal Care,Electric Trimmer,1,1399,855.49,15,Marketplace,COD,Delivered
+ORD-1048,2025-06-06,CUST-0010,Customer_010,Kolkata,West Bengal,Personal Care,Hair Dryer,1,1099,629.8,15,Marketplace,Debit Card,Cancelled
+ORD-1042,2025-06-11,CUST-0109,Customer_109,Delhi,Delhi,Personal Care,Electric Trimmer,1,1399,972.4,10,Web,Credit Card,Delivered
+ORD-1211,2025-07-27,CUST-0057,Customer_057,Kolkata,West Bengal,Home & Kitchen,Air Fryer 4L,2,4999,2766.49,,Web,COD,Delivered
+ORD-1425,2025-07-08,CUST-0011,Customer_011,Pune,Maharashtra,Apparel,Denim Jacket,1,2199,1380.27,5,mobile app,COD,Delivered
+ORD-1218,27/06/2025,CUST-0118,Customer_118,Chennai,Tamil Nadu,Apparel,Running Shoes,2,2799,1697.73,10,Mobile App,Debit Card,Cancelled
+ORD-1365,2025-02-23,CUST-0124,Customer_124,Hyderabad,Telangana,Home & Kitchen,Air Fryer 4L,1,4999,3194.21,0,Web,Credit Card,Delivered
+ORD-1076,2025-06-06,CUST-0133,Customer_133,Kolkata,West Bengal,Apparel,Cotton T-Shirt,2,499,312.57,5,Mobile App,COD,Delivered
+ORD-1051,2025-12-10,CUST-0033,Customer_033,Mumbai,Maharashtra,Home & Kitchen,Electric Kettle,2,1199,701.67,15,Mobile App,Credit Card,Delivered
+ORD-1474,2025-05-14,CUST-0075,Customer_075,  bengaluru  ,Karnataka,Personal Care,Electric Trimmer,1,1399,941.78,15,Marketplace,Credit Card,Cancelled
+ORD-1185,2025-05-25,CUST-0102,Customer_102,Mumbai,Maharashtra,Electronics,Mechanical Keyboard,2,3299,2012.95,0,Mobile App,Debit Card,Delivered
+ORD-1399,2025-12-08,CUST-0030,Customer_030,Chennai,Tamil Nadu,Personal Care,Skincare Kit,3,1599,1116.25,15,Mobile App,Credit Card,Delivered
+ORD-1422,2025-08-23,CUST-0032,Customer_032,Pune,Maharashtra,Home & Kitchen,Water Bottle 1L,1,599,332.43,5,Mobile App,Debit Card,Returned
+ORD-1099,22/07/2025,CUST-0118,Customer_118,Chennai,Tamil Nadu,Home & Kitchen,Air Fryer 4L,1,4999,3170.03,5,Marketplace,Debit Card,Returned
+ORD-1299,2025-08-16,CUST-0098,Customer_098,Delhi,Delhi,Electronics,Wireless Earbuds,4,1899,1124.82,20,Marketplace,Credit Card,Cancelled
+ORD-1265,2025-06-13,CUST-0038,Customer_038,Pune,Maharashtra,Home & Kitchen,Air Fryer 4L,3,4999,3563.79,15,Web,Debit Card,Delivered
+ORD-1168,2025-05-10,CUST-0078,Customer_078,Hyderabad,Telangana,Home & Kitchen,Desk Lamp,1,899,614.24,0,Mobile App,COD,Delivered
+ORD-1054,2025-07-14,CUST-0008,Customer_008,Mumbai,Maharashtra,Personal Care,Electric Trimmer,1,1399,886.05,0,Marketplace,UPI,Delivered
+ORD-1127,2025-06-24,CUST-0086,Customer_086,Pune,Maharashtra,Electronics,USB-C Hub,3,1299,740.36,20,Marketplace,Credit Card,Cancelled
+ORD-1476,2025-09-15,CUST-0087,Customer_087,Hyderabad,Telangana,Personal Care,Hair Dryer,3,1099,737.36,20,Marketplace,Debit Card,Delivered
+ORD-1267,2025-12-18,CUST-0130,Customer_130,Bengaluru,Karnataka,Personal Care,Hair Dryer,2,1099,693.36,0,Web,Net Banking,Returned
+ORD-1194,2025-10-25,CUST-0027,Customer_027,Mumbai,Maharashtra,Home & Kitchen,Air Fryer 4L,2,4999,3044.18,0,mobile app,Credit Card,Cancelled
+ORD-1467,2025-12-03,CUST-0077,Customer_077,Kolkata,West Bengal,Home & Kitchen,Desk Lamp,1,899,578.66,0,Web,Net Banking,Delivered
+ORD-1072,2025-03-28,CUST-0135,Customer_135,Delhi,Delhi,Personal Care,Skincare Kit,1,1599,963.41,5,Mobile App,Debit Card,Delivered
+ORD-1345,2025-07-04,CUST-0045,Customer_045,Chennai,Tamil Nadu,Apparel,Backpack 30L,3,1499,1057.92,10,Web,Credit Card,Delivered
+ORD-1477,2025-03-21,CUST-0124,Customer_124,Hyderabad,Telangana,Home & Kitchen,Water Bottle 1L,1,599,339.73,10,Marketplace,COD,Delivered
+ORD-1367,2025-11-09,CUST-0078,Customer_078,Hyderabad,Telangana,Apparel,Cotton T-Shirt,2,499,288.79,15,Web,Debit Card,Cancelled
+ORD-1418,2025-06-25,CUST-0125,Customer_125,Hyderabad,Telangana,Apparel,Running Shoes,1,2799,1778.97,0,Mobile App,Net Banking,Returned
+ORD-1402,2025-07-29,CUST-0006,Customer_006,Mumbai,Maharashtra,Personal Care,Skincare Kit,1,1599,1008.27,0,Marketplace,COD,Cancelled
+ORD-1342,2025-07-05,CUST-0074,Customer_074,Bengaluru,Karnataka,Apparel,Backpack 30L,1,1499,914.62,15,Mobile App,Net Banking,Returned
+ORD-1146,2025-02-21,CUST-0097,Customer_097,Mumbai,Maharashtra,Personal Care,Skincare Kit,1,1599,1024.71,10,Marketplace,Net Banking,Delivered
+ORD-1154,2025-08-03,CUST-0036,Customer_036,Bengaluru,Karnataka,Personal Care,Electric Trimmer,1,1399,897.25,20,Mobile App,Net Banking,Delivered
+ORD-1180,2025-08-17,CUST-0016,Customer_016,Mumbai,Maharashtra,Home & Kitchen,Water Bottle 1L,1,599,423.75,5,Marketplace,Debit Card,Delivered
+ORD-1120,2025-03-21,CUST-0139,Customer_139,Pune,Maharashtra,Apparel,Cotton T-Shirt,1,499,307.79,15,Mobile App,Credit Card,Delivered
+ORD-1305,2025-10-01,CUST-0130,Customer_130,Bengaluru,Karnataka,Home & Kitchen,Electric Kettle,2,1199,817.63,5,Mobile App,Debit Card,Cancelled
+ORD-1433,2025-07-19,CUST-0091,Customer_091,Kolkata,West Bengal,Apparel,Cotton T-Shirt,1,499,285.33,0,mobile app,Debit Card,Cancelled
+ORD-1274,2025-08-06,CUST-0103,Customer_103,Pune,Maharashtra,Apparel,Cotton T-Shirt,3,499,328.77,0,Marketplace,UPI,Delivered
+ORD-1341,2025-07-25,CUST-0085,Customer_085,Pune,Maharashtra,Personal Care,Skincare Kit,1,1599,1045.82,0,Web,Net Banking,Cancelled
+ORD-1283,2025-10-07,CUST-0031,Customer_031,Bengaluru,Karnataka,Personal Care,Electric Trimmer,2,1399,929.77,0,Marketplace,Net Banking,Delivered
+ORD-1458,2025-11-16,CUST-0093,Customer_093,Chennai,Tamil Nadu,Apparel,Backpack 30L,2,1499,956.19,5,Marketplace,Credit Card,Delivered
+ORD-1366,2025-11-23,CUST-0080,Customer_080,Delhi,Delhi,Electronics,Bluetooth Speaker,1,2499,1573.64,0,Marketplace,Net Banking,Cancelled
+ORD-1290,2025-09-15,CUST-0134,Customer_134,Chennai,Tamil Nadu,Personal Care,Electric Trimmer,1,1399,799.19,0,Mobile App,Debit Card,Cancelled
+ORD-1298,2025-10-03,CUST-0128,Customer_128,Pune,Maharashtra,Personal Care,Skincare Kit,2,1599,901.26,5,Mobile App,UPI,Delivered
+ORD-1382,2025-05-08,CUST-0134,Customer_134,Chennai,Tamil Nadu,Home & Kitchen,Water Bottle 1L,-3,599,404.34,0,Marketplace,UPI,Delivered
+ORD-1413,2025-09-23,CUST-0075,Customer_075,Bengaluru,Karnataka,Personal Care,Hair Dryer,2,1099,760.38,5,mobile app,COD,Returned
+ORD-1121,2025-08-14,CUST-0098,Customer_098,Delhi,Delhi,Home & Kitchen,Water Bottle 1L,1,599,357.52,0,Web,,Cancelled
+ORD-1174,2025-07-22,CUST-0043,Customer_043,Mumbai,Maharashtra,Home & Kitchen,Air Fryer 4L,2,4999,3322.34,15,Web,Credit Card,Cancelled
+ORD-1233,2025-04-27,CUST-0115,Customer_115,Chennai,Tamil Nadu,Personal Care,Electric Trimmer,1,1399,946.69,,Web,UPI,Delivered
+ORD-1003,2025-05-17,CUST-0068,Customer_068,Pune,Maharashtra,Electronics,Mechanical Keyboard,1,3299,2059.19,5,Web,COD,Returned
+ORD-1378,21/06/2025,CUST-0085,Customer_085,Pune,Maharashtra,Electronics,Mechanical Keyboard,1,3299,2287.82,10,Web,Net Banking,Delivered
+ORD-1294,30/01/2025,CUST-0078,Customer_078,Hyderabad,Telangana,Electronics,USB-C Hub,-1,1299,832.62,10,Marketplace,COD,Delivered
+ORD-1153,2025-10-27,CUST-0118,Customer_118,Chennai,Tamil Nadu,Home & Kitchen,Air Fryer 4L,3,4999,2821.47,15,Mobile App,Debit Card,Delivered
+ORD-1230,2025-11-24,CUST-0034,Customer_034,Bengaluru,Karnataka,Personal Care,Hair Dryer,3,1099,613.04,10,mobile app,Debit Card,Delivered
+ORD-1484,2025-07-02,CUST-0108,Customer_108,Bengaluru,Karnataka,Apparel,Backpack 30L,3,1499,1035.2,0,Mobile App,COD,Delivered
+ORD-1334,2025-05-31,CUST-0116,Customer_116,Delhi,Delhi,Electronics,USB-C Hub,2,1299,835.11,20,Marketplace,COD,Delivered
+ORD-1388,2025-07-02,CUST-0054,Customer_054,Mumbai,Maharashtra,Electronics,USB-C Hub,1,1299,865.77,0,Marketplace,COD,Delivered
+ORD-1025,2025-05-21,CUST-0039,Customer_039,Chennai,Tamil Nadu,Apparel,Cotton T-Shirt,4,499,321.79,0,Marketplace,Net Banking,Returned
+ORD-1064,2025-10-06,CUST-0030,Customer_030,Chennai,Tamil Nadu,Electronics,Bluetooth Speaker,1,2499,1569.91,15,mobile app,UPI,Delivered
+ORD-1182,2025-07-25,CUST-0011,Customer_011,Pune,Maharashtra,Apparel,Running Shoes,1,2799,2000.24,0,Marketplace,Net Banking,Delivered
+ORD-1260,29/05/2025,CUST-0003,Customer_003,Delhi,Delhi,Home & Kitchen,Water Bottle 1L,1,599,387.12,0,Mobile App,COD,Delivered
+ORD-1322,2025-03-02,CUST-0003,Customer_003,Delhi,Delhi,Personal Care,Skincare Kit,1,1599,977.37,20,Web,UPI,Delivered
+ORD-1133,2025-04-20,CUST-0111,Customer_111,Hyderabad,Telangana,Electronics,Wireless Earbuds,1,1899,1106.41,0,mobile app,Debit Card,Delivered
+ORD-1191,2025-06-17,CUST-0046,Customer_046,Delhi,Delhi,Electronics,Wireless Earbuds,1,1899,1340.56,20,Web,Net Banking,Delivered
+ORD-1431,2025-07-30,CUST-0031,Customer_031,Bengaluru,Karnataka,Personal Care,Electric Trimmer,3,1399,878.77,10,Web,Credit Card,Returned
+ORD-1031,2025-08-23,CUST-0083,Customer_083,Bengaluru,Karnataka,Electronics,USB-C Hub,1,1299,823.86,20,Marketplace,Net Banking,Delivered
+ORD-1375,2025-09-10,CUST-0071,Customer_071,Hyderabad,Telangana,Personal Care,Skincare Kit,3,1599,949.4,5,Web,Debit Card,Delivered
+ORD-1057,2025-12-31,CUST-0034,Customer_034,Bengaluru,Karnataka,Electronics,Bluetooth Speaker,2,2499,1524.67,10,Marketplace,UPI,Delivered
+ORD-1259,2025-10-11,CUST-0010,Customer_010,Kolkata,West Bengal,Apparel,Denim Jacket,2,2199,1346.2,0,Mobile App,Net Banking,Cancelled
+ORD-1217,2025-08-01,CUST-0019,Customer_019,Mumbai,Maharashtra,Home & Kitchen,Electric Kettle,3,1199,767.45,10,Marketplace,UPI,Delivered
+ORD-1372,2025-07-12,CUST-0070,Customer_070,Mumbai,Maharashtra,Apparel,Backpack 30L,2,1499,991.2,5,Marketplace,COD,Cancelled
+ORD-1156,2025-08-30,CUST-0057,Customer_057,Kolkata,West Bengal,Electronics,Bluetooth Speaker,1,2499,1445.91,5,Marketplace,Net Banking,Cancelled
+ORD-1397,2025-07-09,CUST-0009,Customer_009,Mumbai,Maharashtra,Personal Care,Electric Trimmer,2,1399,898.46,15,Mobile App,UPI,Returned
+ORD-1427,2025-05-10,CUST-0027,Customer_027,Mumbai,Maharashtra,Electronics,Bluetooth Speaker,4,2499,1459.53,5,Marketplace,UPI,Delivered
+ORD-1124,2025-09-17,CUST-0110,Customer_110,Chennai,Tamil Nadu,Personal Care,Hair Dryer,4,1099,729.88,20,mobile app,COD,Delivered
